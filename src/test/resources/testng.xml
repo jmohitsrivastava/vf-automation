@@ -7,4 +7,23 @@
       <class name="com.ventraflow.automation.tests.AuthTests"/>
     </classes>
   </test>
+
+  <test name="Users Tests">
+    <classes>
+      <class name="com.ventraflow.automation.tests.UserTests"/>
+    </classes>
+  </test>
+
+  <test name="Get User By ID Tests">
+    <classes>
+      <class name="com.ventraflow.automation.tests.GetUserByIdTests"/>
+    </classes>
+  </test>
+
+  <test name="Create-User Tests">
+    <classes>
+      <class name="com.ventraflow.automation.tests.CreateUserTests"/>
+    </classes>
+  </test>
+
 </suite>

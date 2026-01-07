@@ -6,9 +6,9 @@ import io.restassured.response.Response;
 
 public class LoginService extends BaseService {
 
-    private final String loginEndpoint = "/v1/auth/login"; // add leading slash;
+    private static final String LOGIN_ENDPOINT = "/v1/auth/login";
 
     public Response login(LoginRequest request) {
-        return post(loginEndpoint, request);
+        return post(LOGIN_ENDPOINT, request);
     }
 }
