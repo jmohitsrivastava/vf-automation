@@ -1,0 +1,14 @@
+# ===== Maven =====
+target/
+*.class
+
+# ===== Allure =====
+allure-results/
+allure-report/
+
+# ===== IDE =====
+.idea/
+*.iml
+
+# ===== Logs =====
+*.log
