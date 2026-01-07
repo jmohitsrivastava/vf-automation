@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="11.686" tests="7" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/viditbansal/Desktop/ventraflow-automation/target/test-classes:/Users/viditbansal/Desktop/ventraflow-automation/target/classes:/Users/viditbansal/.m2/repository/org/testng/testng/7.8.0/testng-7.8.0.jar:/Users/viditbansal/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/Users/viditbansal/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/viditbansal/.m2/repository/org/webjars/jquery/3.6.1/jquery-3.6.1.jar:/Users/viditbansal/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/Users/viditbansal/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/Users/viditbansal/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/Users/viditbansal/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/viditbansal/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/viditbansal/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/viditbansal/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/viditbansal/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/viditbansal/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/viditbansal/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/viditbansal/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/Users/viditbansal/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/Users/viditbansal/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/Users/viditbansal/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/Users/viditbansal/.m2/repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/Users/viditbansal/.m2/repository/org/slf4j/slf4j-simple/2.0.9/slf4j-simple-2.0.9.jar:/Users/viditbansal/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.15.2/jackson-databind-2.15.2.jar:/Users/viditbansal/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.15.2/jackson-annotations-2.15.2.jar:/Users/viditbansal/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.2/jackson-core-2.15.2.jar:/Users/viditbansal/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar:/Users/viditbansal/.m2/repository/io/qameta/allure/allure-testng/2.25.0/allure-testng-2.25.0.jar:/Users/viditbansal/.m2/repository/io/qameta/allure/allure-java-commons/2.25.0/allure-java-commons-2.25.0.jar:/Users/viditbansal/.m2/repository/io/qameta/allure/allure-model/2.25.0/allure-model-2.25.0.jar:/Users/viditbansal/.m2/repository/io/qameta/allure/allure-test-filter/2.25.0/allure-test-filter-2.25.0.jar:/Users/viditbansal/.m2/repository/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14.jar:/Users/viditbansal/.m2/repository/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.jar:"/>
+    <property name="java.vm.vendor" value="Microsoft"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://www.microsoft.com"/>
+    <property name="user.timezone" value="Asia/Kolkata"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="/Users/viditbansal/Library/Java/JavaVirtualMachines/ms-21.0.9/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/viditbansal/Desktop/ventraflow-automation/target/surefire/surefirebooter-20260106161602419_3.jar /Users/viditbansal/Desktop/ventraflow-automation/target/surefire 2026-01-06T16-16-02_284-jvmRun1 surefire-20260106161602419_1tmp surefire_0-20260106161602419_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/viditbansal/Desktop/ventraflow-automation/target/test-classes:/Users/viditbansal/Desktop/ventraflow-automation/target/classes:/Users/viditbansal/.m2/repository/org/testng/testng/7.8.0/testng-7.8.0.jar:/Users/viditbansal/.m2/repository/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar:/Users/viditbansal/.m2/repository/com/beust/jcommander/1.82/jcommander-1.82.jar:/Users/viditbansal/.m2/repository/org/webjars/jquery/3.6.1/jquery-3.6.1.jar:/Users/viditbansal/.m2/repository/io/rest-assured/rest-assured/5.4.0/rest-assured-5.4.0.jar:/Users/viditbansal/.m2/repository/org/apache/groovy/groovy/4.0.16/groovy-4.0.16.jar:/Users/viditbansal/.m2/repository/org/apache/groovy/groovy-xml/4.0.16/groovy-xml-4.0.16.jar:/Users/viditbansal/.m2/repository/org/apache/httpcomponents/httpclient/4.5.13/httpclient-4.5.13.jar:/Users/viditbansal/.m2/repository/org/apache/httpcomponents/httpcore/4.4.13/httpcore-4.4.13.jar:/Users/viditbansal/.m2/repository/commons-logging/commons-logging/1.2/commons-logging-1.2.jar:/Users/viditbansal/.m2/repository/commons-codec/commons-codec/1.11/commons-codec-1.11.jar:/Users/viditbansal/.m2/repository/org/apache/httpcomponents/httpmime/4.5.13/httpmime-4.5.13.jar:/Users/viditbansal/.m2/repository/org/hamcrest/hamcrest/2.2/hamcrest-2.2.jar:/Users/viditbansal/.m2/repository/org/ccil/cowan/tagsoup/tagsoup/1.2.1/tagsoup-1.2.1.jar:/Users/viditbansal/.m2/repository/io/rest-assured/json-path/5.4.0/json-path-5.4.0.jar:/Users/viditbansal/.m2/repository/org/apache/groovy/groovy-json/4.0.16/groovy-json-4.0.16.jar:/Users/viditbansal/.m2/repository/io/rest-assured/rest-assured-common/5.4.0/rest-assured-common-5.4.0.jar:/Users/viditbansal/.m2/repository/io/rest-assured/xml-path/5.4.0/xml-path-5.4.0.jar:/Users/viditbansal/.m2/repository/org/apache/commons/commons-lang3/3.11/commons-lang3-3.11.jar:/Users/viditbansal/.m2/repository/org/slf4j/slf4j-simple/2.0.9/slf4j-simple-2.0.9.jar:/Users/viditbansal/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.15.2/jackson-databind-2.15.2.jar:/Users/viditbansal/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.15.2/jackson-annotations-2.15.2.jar:/Users/viditbansal/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.15.2/jackson-core-2.15.2.jar:/Users/viditbansal/.m2/repository/org/projectlombok/lombok/1.18.30/lombok-1.18.30.jar:/Users/viditbansal/.m2/repository/io/qameta/allure/allure-testng/2.25.0/allure-testng-2.25.0.jar:/Users/viditbansal/.m2/repository/io/qameta/allure/allure-java-commons/2.25.0/allure-java-commons-2.25.0.jar:/Users/viditbansal/.m2/repository/io/qameta/allure/allure-model/2.25.0/allure-model-2.25.0.jar:/Users/viditbansal/.m2/repository/io/qameta/allure/allure-test-filter/2.25.0/allure-test-filter-2.25.0.jar:/Users/viditbansal/.m2/repository/ch/qos/logback/logback-classic/1.4.14/logback-classic-1.4.14.jar:/Users/viditbansal/.m2/repository/ch/qos/logback/logback-core/1.4.14/logback-core-1.4.14.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/viditbansal"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="/Users/viditbansal/Library/Java/JavaVirtualMachines/ms-21.0.9/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/viditbansal/Desktop/ventraflow-automation"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="apple.awt.application.name" value="ForkedBooter"/>
+    <property name="surefire.real.class.path" value="/Users/viditbansal/Desktop/ventraflow-automation/target/surefire/surefirebooter-20260106161602419_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="21.0.9+10-LTS"/>
+    <property name="user.name" value="viditbansal"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="11.7.10"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Microsoft-12574466"/>
+    <property name="localRepository" value="/Users/viditbansal/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/microsoft/openjdk/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/53/wxqdj9g93qs1pdds0r3w07kc0000gn/T/"/>
+    <property name="java.version" value="21.0.9"/>
+    <property name="user.dir" value="/Users/viditbansal/Desktop/ventraflow-automation"/>
+    <property name="os.arch" value="x86_64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="native.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/Users/viditbansal/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Microsoft"/>
+    <property name="java.vm.version" value="21.0.9+10-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="testLoginWithEmptyEmail" classname="com.ventraflow.automation.tests.AuthTests" time="3.051">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://dev-portal-api.infinitybeyonds.com/v1/auth/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "email": "",
+    "password": "Admin1@ibc"
+}
+HTTP/1.1 400 Bad Request
+Date: Tue, 06 Jan 2026 10:46:06 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 61
+Connection: keep-alive
+Server: cloudflare
+content-security-policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+x-dns-prefetch-control: off
+expect-ct: max-age=0
+x-frame-options: SAMEORIGIN
+X-Frame-Options: DENY
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+x-download-options: noopen
+x-content-type-options: nosniff
+X-Content-Type-Options: nosniff
+x-permitted-cross-domain-policies: none
+referrer-policy: no-referrer
+Referrer-Policy: strict-origin-when-cross-origin
+x-xss-protection: 0
+access-control-allow-origin: *
+x-ratelimit-limit: 20
+x-ratelimit-remaining: 7
+x-ratelimit-reset: 1767696431
+etag: W/"3d-1WrC/x6PBmkhOZK3FyVAQAnQiCA"
+vary: Accept-Encoding
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Y88bIlzxAGitumV4PRrvZF%2Fyq5Lf5GBJFLZwmTZrA0mgeJex2beDQTri0x95pxPXBr46Qjq7ROKNUpYDRX32rXg7DY5%2BV39f7pfEBbD%2Fq4f%2F6zKrN2U6Xv5U6BiwQBIwF9c%3D"}]}
+CF-RAY: 9b9aa130b84087c6-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "code": 400,
+    "message": "\"email\" is not allowed to be empty"
+}
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="testLoginWithEmptyPassword" classname="com.ventraflow.automation.tests.AuthTests" time="1.266">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://dev-portal-api.infinitybeyonds.com/v1/auth/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "email": "admin@infinitybeyonds.com",
+    "password": ""
+}
+HTTP/1.1 400 Bad Request
+Date: Tue, 06 Jan 2026 10:46:08 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 64
+Connection: keep-alive
+Server: cloudflare
+content-security-policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+x-dns-prefetch-control: off
+expect-ct: max-age=0
+x-frame-options: SAMEORIGIN
+X-Frame-Options: DENY
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+x-download-options: noopen
+x-content-type-options: nosniff
+X-Content-Type-Options: nosniff
+x-permitted-cross-domain-policies: none
+referrer-policy: no-referrer
+Referrer-Policy: strict-origin-when-cross-origin
+x-xss-protection: 0
+access-control-allow-origin: *
+x-ratelimit-limit: 20
+x-ratelimit-remaining: 6
+x-ratelimit-reset: 1767696431
+etag: W/"40-RGCwENtw4QBXtLnwcws+gKyJdPQ"
+vary: Accept-Encoding
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=aqnj%2BLmQ%2B%2BZSXMXjnKB8Tp60N%2Bb29QjI2SbFukMzR0cGriISqp9q2VfVMwhKp7Arp4OKjLk16kG8sPhWQfaj6BVAuuIhDoyxiZKLfytbFY0Y%2F8i9XR9eRKnU8mA6HJ1gpN8%3D"}]}
+CF-RAY: 9b9aa138d9d1aa81-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "code": 400,
+    "message": "\"password\" is not allowed to be empty"
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testLoginWithInvalidEmail" classname="com.ventraflow.automation.tests.AuthTests" time="1.232">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://dev-portal-api.infinitybeyonds.com/v1/auth/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "email": "nonexistent@company.com",
+    "password": "Admin1@ibc"
+}
+HTTP/1.1 401 Unauthorized
+Date: Tue, 06 Jan 2026 10:46:09 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 52
+Connection: keep-alive
+Server: cloudflare
+content-security-policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+x-dns-prefetch-control: off
+expect-ct: max-age=0
+x-frame-options: SAMEORIGIN
+X-Frame-Options: DENY
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+x-download-options: noopen
+x-content-type-options: nosniff
+X-Content-Type-Options: nosniff
+x-permitted-cross-domain-policies: none
+referrer-policy: no-referrer
+Referrer-Policy: strict-origin-when-cross-origin
+x-xss-protection: 0
+access-control-allow-origin: *
+x-ratelimit-limit: 20
+x-ratelimit-remaining: 5
+x-ratelimit-reset: 1767696431
+etag: W/"34-N28IwKB3We4cL8nLP6y9XNOSKyY"
+vary: Accept-Encoding
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ul2MBfoMp9qqe2CMbxELQtB5jAGwnyQQVIVMwNT2Vi%2Bg4X6NrJRcaItZU1c7lHoHGIcsrM6TatV%2FxHiw%2Be8WYqDpO9l9azBkNEqmbZRPtsrbr6YAR1bveTx18jHPEa9jbfI%3D"}]}
+CF-RAY: 9b9aa1412d47fd90-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "code": 401,
+    "message": "Incorrect email or password"
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testLoginWithInvalidEmailFormat" classname="com.ventraflow.automation.tests.AuthTests" time="1.417">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://dev-portal-api.infinitybeyonds.com/v1/auth/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "email": "admin@@company.com",
+    "password": "Admin1@ibc"
+}
+HTTP/1.1 401 Unauthorized
+Date: Tue, 06 Jan 2026 10:46:10 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 52
+Connection: keep-alive
+Server: cloudflare
+content-security-policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+x-dns-prefetch-control: off
+expect-ct: max-age=0
+x-frame-options: SAMEORIGIN
+X-Frame-Options: DENY
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+x-download-options: noopen
+x-content-type-options: nosniff
+X-Content-Type-Options: nosniff
+x-permitted-cross-domain-policies: none
+referrer-policy: no-referrer
+Referrer-Policy: strict-origin-when-cross-origin
+x-xss-protection: 0
+access-control-allow-origin: *
+x-ratelimit-limit: 20
+x-ratelimit-remaining: 4
+x-ratelimit-reset: 1767696431
+etag: W/"34-N28IwKB3We4cL8nLP6y9XNOSKyY"
+vary: Accept-Encoding
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=rR7bD41APLmh4XpfVEe%2FhUF7K1%2Fs%2FDGM6HQoQnlcdnQU63%2BdPgnhUM4NP5IR%2FCeedrwq%2FbjZ2dhCTUcix%2B2yME8ihGAq16sJm6jIFmDNRRF2AQpRUHk2Hi1tg1%2BvC%2Fk3sB0%3D"}]}
+CF-RAY: 9b9aa148bd8f9f98-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "code": 401,
+    "message": "Incorrect email or password"
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testLoginWithInvalidPassword" classname="com.ventraflow.automation.tests.AuthTests" time="1.242">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://dev-portal-api.infinitybeyonds.com/v1/auth/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "email": "admin@infinitybeyonds.com",
+    "password": "WrongPassword123!"
+}
+HTTP/1.1 401 Unauthorized
+Date: Tue, 06 Jan 2026 10:46:12 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 52
+Connection: keep-alive
+Server: cloudflare
+content-security-policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+x-dns-prefetch-control: off
+expect-ct: max-age=0
+x-frame-options: SAMEORIGIN
+X-Frame-Options: DENY
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+x-download-options: noopen
+x-content-type-options: nosniff
+X-Content-Type-Options: nosniff
+x-permitted-cross-domain-policies: none
+referrer-policy: no-referrer
+Referrer-Policy: strict-origin-when-cross-origin
+x-xss-protection: 0
+access-control-allow-origin: *
+x-ratelimit-limit: 20
+x-ratelimit-remaining: 3
+x-ratelimit-reset: 1767696431
+etag: W/"34-N28IwKB3We4cL8nLP6y9XNOSKyY"
+vary: Accept-Encoding
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=MJbzkuALJwYJTFgRL6VaVDJUI1jDZaXp4OP%2Fl2xtLJV%2BRQNhztmHPHLTp%2BSViO89a%2FfwvKV4%2Bj8AuqxSShcEesR4XMjcBvlxkwiLcNlvtuJV4fTwAK7fZI2Q6uOyNNovMJM%3D"}]}
+CF-RAY: 9b9aa1518ddd3e38-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "code": 401,
+    "message": "Incorrect email or password"
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testLoginWithSQLInjection" classname="com.ventraflow.automation.tests.AuthTests" time="1.221">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://dev-portal-api.infinitybeyonds.com/v1/auth/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "email": "admin' OR '1'='1",
+    "password": "Admin1@ibc"
+}
+HTTP/1.1 400 Bad Request
+Date: Tue, 06 Jan 2026 10:46:13 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 41
+Connection: keep-alive
+Server: cloudflare
+content-security-policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+x-dns-prefetch-control: off
+expect-ct: max-age=0
+x-frame-options: SAMEORIGIN
+X-Frame-Options: DENY
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+x-download-options: noopen
+x-content-type-options: nosniff
+X-Content-Type-Options: nosniff
+x-permitted-cross-domain-policies: none
+referrer-policy: no-referrer
+Referrer-Policy: strict-origin-when-cross-origin
+x-xss-protection: 0
+access-control-allow-origin: *
+x-ratelimit-limit: 20
+x-ratelimit-remaining: 2
+x-ratelimit-reset: 1767696431
+etag: W/"29-1WEm/2hKJAL+Za7KqkogukC4PrA"
+vary: Accept-Encoding
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=3FjU9mMwh%2Bw4h3PgALg8FmjzsepY1bXTjKqop4yhRvWfW%2FieNvrOy2e1aFb7a4FrHLG%2FqnQbTb4dI5s8raYDm61Mif%2FjkaKJs1xFqANnWl3RPgacm%2B9Yo8u8psYcmRkPkcg%3D"}]}
+CF-RAY: 9b9aa1591881ff91-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "message": "Malicious payload detected."
+}
+]]></system-out>
+  </testcase>
+  <testcase name="testLoginWithValidCredentials" classname="com.ventraflow.automation.tests.AuthTests" time="0.861">
+    <system-out><![CDATA[Request method:	POST
+Request URI:	https://dev-portal-api.infinitybeyonds.com/v1/auth/login
+Proxy:			<none>
+Request params:	<none>
+Query params:	<none>
+Form params:	<none>
+Path params:	<none>
+Headers:		Accept=*/*
+				Content-Type=application/json
+Cookies:		<none>
+Multiparts:		<none>
+Body:
+{
+    "email": "admin@infinitybeyonds.com",
+    "password": "Admin1@ibc"
+}
+HTTP/1.1 200 OK
+Date: Tue, 06 Jan 2026 10:46:14 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Server: cloudflare
+content-security-policy: default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+x-dns-prefetch-control: off
+expect-ct: max-age=0
+x-frame-options: SAMEORIGIN
+X-Frame-Options: DENY
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+x-download-options: noopen
+x-content-type-options: nosniff
+X-Content-Type-Options: nosniff
+x-permitted-cross-domain-policies: none
+referrer-policy: no-referrer
+Referrer-Policy: strict-origin-when-cross-origin
+x-xss-protection: 0
+access-control-allow-origin: *
+x-ratelimit-limit: 20
+x-ratelimit-remaining: 1
+x-ratelimit-reset: 1767696431
+etag: W/"43b-SO9a16tGziLMg0GVThmUFlSwE2I"
+vary: Accept-Encoding
+Content-Encoding: gzip
+cf-cache-status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=1ZzZ2Djm%2BJnj%2BSR3KvZ%2Fh%2Bek%2FWGeLMg9wdjv%2FYZsjKq199KU9xVo0UL2o38Sw%2BfunES0b0%2F%2FMTZI4fnQJS4pDFt9udrBrVNf33tFAbL9dVQ7e31WYfvZRNmTaHyw0mvFnLE%3D"}]}
+CF-RAY: 9b9aa160c8f93df0-SIN
+alt-svc: h3=":443"; ma=86400
+
+{
+    "user": {
+        "role": "superadmin",
+        "isEmailVerified": true,
+        "isActive": true,
+        "blocked": false,
+        "blockedReason": "",
+        "blockedBy": "system",
+        "isTwoFAEnabled": true,
+        "isApproved": true,
+        "name": "VF Admin",
+        "email": "admin@infinitybeyonds.com",
+        "createdAt": "2025-08-20T12:14:30.097Z",
+        "updatedAt": "2025-12-24T12:05:20.173Z",
+        "id": "68a5bc2644d1a2143dfe1d78"
+    },
+    "tokens": {
+        "access": {
+            "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGE1YmMyNjQ0ZDFhMjE0M2RmZTFkNzgiLCJpYXQiOjE3Njc2OTYzNzQsImV4cCI6MTc2NzcxMDc3NCwidHlwZSI6ImFjY2VzcyJ9.aHUb44zZqOPE1rDbRugSnc7w4PRmelv0nv750ep_yc4",
+            "expires": "2026-01-06T14:46:14.124Z"
+        },
+        "refresh": {
+            "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGE1YmMyNjQ0ZDFhMjE0M2RmZTFkNzgiLCJpYXQiOjE3Njc2OTYzNzQsImV4cCI6MTc3MDI4ODM3NCwidHlwZSI6InJlZnJlc2gifQ.AqfBed-2ic1Hyvc8d5cU8YTWRdvH_W4XL_lsnyMOyXk",
+            "expires": "2026-02-05T10:46:14.124Z"
+        }
+    },
+    "userPermissions": [
+        "getUsers",
+        "manageUsers",
+        "getPartners",
+        "managePartners",
+        "getPartnerships",
+        "managePartnerships",
+        "getCertificates",
+        "manageCertificates",
+        "getIncomingFiles",
+        "manageIncomingFiles",
+        "manageFiles",
+        "getAck997",
+        "manageAck997"
+    ]
+}
+]]></system-out>
+  </testcase>
+</testsuite>

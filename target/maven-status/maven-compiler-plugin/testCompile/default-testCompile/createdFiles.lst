@@ -1,0 +1,10 @@
+com/ventraflow/automation/tests/AuthTests.class
+com/ventraflow/automation/utils/ConfigReader.class
+com/ventraflow/automation/services/LoginService.class
+com/ventraflow/automation/models/LoginRequest.class
+com/ventraflow/automation/models/LoginResponse$Tokens$Access.class
+com/ventraflow/automation/models/LoginResponse$Tokens.class
+com/ventraflow/automation/models/LoginResponse$User.class
+com/ventraflow/automation/models/LoginResponse$Tokens$Refresh.class
+com/ventraflow/automation/models/LoginResponse.class
+com/ventraflow/automation/base/BaseService.class
