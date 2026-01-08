@@ -1,7 +1,7 @@
-package com.ventraflow.automation.services;
+package com.ventraflow.automation.services.authservices;
 
 import com.ventraflow.automation.base.BaseService;
-import com.ventraflow.automation.models.LoginRequest;
+import com.ventraflow.automation.models.authmodels.LoginRequest;
 import io.restassured.response.Response;
 
 public class LoginService extends BaseService {

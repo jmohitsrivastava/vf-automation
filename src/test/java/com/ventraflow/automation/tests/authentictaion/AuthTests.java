@@ -1,8 +1,8 @@
-package com.ventraflow.automation.tests;
+package com.ventraflow.automation.tests.authentictaion;
 
-import com.ventraflow.automation.models.LoginRequest;
-import com.ventraflow.automation.models.LoginResponse;
-import com.ventraflow.automation.services.LoginService;
+import com.ventraflow.automation.models.authmodels.LoginRequest;
+import com.ventraflow.automation.models.authmodels.LoginResponse;
+import com.ventraflow.automation.services.authservices.LoginService;
 import com.ventraflow.automation.utils.ConfigReader;
 import io.qameta.allure.*;
 import io.restassured.response.Response;

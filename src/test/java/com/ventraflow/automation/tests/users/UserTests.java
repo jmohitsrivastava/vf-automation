@@ -1,7 +1,7 @@
-package com.ventraflow.automation.tests;
+package com.ventraflow.automation.tests.users;
 
-import com.ventraflow.automation.models.UsersResponse;
-import com.ventraflow.automation.services.UserService;
+import com.ventraflow.automation.models.usersmodels.UsersResponse;
+import com.ventraflow.automation.services.userservices.UserService;
 import com.ventraflow.automation.utils.AuthUtil;
 import io.qameta.allure.*;
 import io.restassured.response.Response;

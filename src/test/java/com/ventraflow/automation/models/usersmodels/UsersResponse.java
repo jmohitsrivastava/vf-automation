@@ -1,4 +1,4 @@
-package com.ventraflow.automation.models;
+package com.ventraflow.automation.models.usersmodels;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import lombok.Data;

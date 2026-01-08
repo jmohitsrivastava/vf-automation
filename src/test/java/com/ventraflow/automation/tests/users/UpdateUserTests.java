@@ -1,6 +1,6 @@
-package com.ventraflow.automation.tests;
+package com.ventraflow.automation.tests.users;
 
-import com.ventraflow.automation.services.UserService;
+import com.ventraflow.automation.services.userservices.UserService;
 import com.ventraflow.automation.utils.AuthUtil;
 import io.qameta.allure.*;
 import io.restassured.response.Response;
@@ -180,9 +180,8 @@ public class UpdateUserTests {
 
             Allure.addAttachment("Delete User Response",
                     "application/json",
-                    deleteResponse.asPrettyString(),
+                    deleteResponse.toString(),
                     ".json");
-
             userId = null;
         }
     }

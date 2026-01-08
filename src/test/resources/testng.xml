@@ -5,17 +5,18 @@
   <!-- ===================== AUTH TESTS ===================== -->
   <test name="Auth Tests">
     <classes>
-      <class name="com.ventraflow.automation.tests.AuthTests"/>
+      <class name="com.ventraflow.automation.tests.authentictaion.AuthTests"/>
     </classes>
   </test>
 
   <!-- ===================== USER-RELATED TESTS ===================== -->
   <test name="User Tests Suite">
     <classes>
-      <class name="com.ventraflow.automation.tests.UserTests"/>
-      <class name="com.ventraflow.automation.tests.GetUserByIdTests"/>
-      <class name="com.ventraflow.automation.tests.CreateUserTests"/>
-      <class name="com.ventraflow.automation.tests.UpdateUserTests"/>
+      <class name="com.ventraflow.automation.tests.users.UserTests"/>
+      <class name="com.ventraflow.automation.tests.users.GetUserByIdTests"/>
+      <class name="com.ventraflow.automation.tests.users.CreateUserTests"/>
+      <class name="com.ventraflow.automation.tests.users.UpdateUserTests"/>
+      <class name="com.ventraflow.automation.tests.users.DeleteUserTests"/>
     </classes>
   </test>
 
