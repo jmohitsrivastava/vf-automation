@@ -20,4 +20,13 @@
     </classes>
   </test>
 
+  <!-- ===================== USER-RELATED TESTS ===================== -->
+  <test name="Partner Tests Suite">
+    <classes>
+      <class name="com.ventraflow.automation.tests.partnertests.CreatePartnerTests"/>
+      <class name="com.ventraflow.automation.tests.partnertests.DeletePartnerTests"/>
+      <class name="com.ventraflow.automation.tests.partnertests.GetAllPartnersTests"/>
+    </classes>
+  </test>
+
 </suite>
