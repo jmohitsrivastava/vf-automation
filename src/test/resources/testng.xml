@@ -32,4 +32,11 @@
     </classes>
   </test>
 
+  <!-- ===================== CERTIFICATE-RELATED TESTS ===================== -->
+  <test name="Certificate Tests Suite">
+    <classes>
+      <class name="com.ventraflow.automation.tests.certificatetests.GetAllCertificatesTests"/>
+    </classes>
+  </test>
+
 </suite>
