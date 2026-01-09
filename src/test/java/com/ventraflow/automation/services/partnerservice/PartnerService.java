@@ -38,28 +38,51 @@ public class PartnerService extends BaseService {
                 .response();
     }
 
-    // ✅ Add this to fetch a partner by ID
+    // ✅ Get partner by ID
     public Response getPartner(String token, String partnerId) {
         String endpoint = baseUrl + "/v1/partners/" + partnerId;
 
         return given()
+                .relaxedHTTPSValidation()
                 .header("Authorization", "Bearer " + token)
                 .header("Content-Type", "application/json")
+                .log().all()
                 .when()
                 .get(endpoint)
                 .then()
+                .log().all()
                 .extract()
                 .response();
     }
 
     public Response getAllPartners(String token) {
-        String endpoint = baseUrl + "/v1/partners"; // define karlo
+        String endpoint = baseUrl + "/v1/partners";
         return given()
+                .relaxedHTTPSValidation()
                 .header("Authorization", "Bearer " + token)
                 .header("Content-Type", "application/json")
+                .log().all()
                 .when()
                 .get(endpoint)
                 .then()
+                .log().all()
+                .extract()
+                .response();
+    }
+
+    // ✅ Deactivate partner by ID
+    public Response deactivatePartner(String token, String partnerId) {
+        String endpoint = baseUrl + "/v1/partners/" + partnerId + "/deactivate";
+
+        return given()
+                .relaxedHTTPSValidation()
+                .header("Authorization", "Bearer " + token)
+                .header("Content-Type", "application/json")
+                .log().all()
+                .when()
+                .post(endpoint)
+                .then()
+                .log().all()
                 .extract()
                 .response();
     }

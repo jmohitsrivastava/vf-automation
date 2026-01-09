@@ -20,12 +20,14 @@
     </classes>
   </test>
 
-  <!-- ===================== USER-RELATED TESTS ===================== -->
+  <!-- ===================== PARTNER-RELATED TESTS ===================== -->
   <test name="Partner Tests Suite">
     <classes>
       <class name="com.ventraflow.automation.tests.partnertests.CreatePartnerTests"/>
       <class name="com.ventraflow.automation.tests.partnertests.DeletePartnerTests"/>
       <class name="com.ventraflow.automation.tests.partnertests.GetAllPartnersTests"/>
+      <class name="com.ventraflow.automation.tests.partnertests.GetPartnerByIdTests"/>
+      <class name="com.ventraflow.automation.tests.partnertests.DeactivatePartnerTests"/>
     </classes>
   </test>
 

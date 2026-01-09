@@ -18,8 +18,9 @@ public class AuthUtil {
      * - Generates token only once.
      * - Reuses the same token for all tests.
      */
-    public static String getToken() {
+    public static String getToken(){
         if (token == null) {
+            System.out.println(token);
             synchronized (lock) {
                 if (token == null) {
                     try {
