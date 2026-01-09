@@ -1,0 +1,30 @@
+Date=Fri, 09 Jan 2026 05:14:32 GMT
+Content-Type=application/json; charset=utf-8
+Content-Length=52
+Connection=keep-alive
+Server=cloudflare
+content-security-policy=default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests
+x-dns-prefetch-control=off
+expect-ct=max-age=0
+x-frame-options=SAMEORIGIN
+X-Frame-Options=DENY
+strict-transport-security=max-age=31536000; includeSubDomains; preload
+Strict-Transport-Security=max-age=63072000; includeSubDomains; preload
+x-download-options=noopen
+x-content-type-options=nosniff
+X-Content-Type-Options=nosniff
+x-permitted-cross-domain-policies=none
+referrer-policy=no-referrer
+Referrer-Policy=strict-origin-when-cross-origin
+x-xss-protection=0
+access-control-allow-origin=*
+x-ratelimit-limit=20
+x-ratelimit-remaining=16
+x-ratelimit-reset=1767936022
+etag=W/"34-N28IwKB3We4cL8nLP6y9XNOSKyY"
+vary=Accept-Encoding
+cf-cache-status=DYNAMIC
+Nel={"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To={"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=z6zQLLni0tzdhri7mJxATwiRrfMRCgT1jdvTs2gbgYxjlENULgkoHLCF1xuhZyf0jsIqJyj2NnWh4VialklKvaq6gTQewwKF10ORw7rKtD%2BwQqPbc15jI1iMq6vG3JqrOJI%3D"}]}
+CF-RAY=9bb173994bffd437-SIN
+alt-svc=h3=":443"; ma=86400

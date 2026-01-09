@@ -1,0 +1,40 @@
+{
+    "user": {
+        "role": "superadmin",
+        "isEmailVerified": true,
+        "isActive": true,
+        "blocked": false,
+        "blockedReason": "",
+        "blockedBy": "system",
+        "name": "Jayansh Srivastava",
+        "email": "srivastavam971@gmail.com",
+        "createdAt": "2026-01-09T05:29:59.358Z",
+        "updatedAt": "2026-01-09T05:29:59.358Z",
+        "id": "6960925733ba82ed0dc61de5"
+    },
+    "tokens": {
+        "access": {
+            "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OTYwOTI1NzMzYmE4MmVkMGRjNjFkZTUiLCJpYXQiOjE3Njc5NDMyMjUsImV4cCI6MTc2Nzk1NzYyNSwidHlwZSI6ImFjY2VzcyJ9.p6xv2L-pVheNzWbcA5ZpnX_3d1hoYewCvsnZoaCyQ7Y",
+            "expires": "2026-01-09T11:20:25.056Z"
+        },
+        "refresh": {
+            "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OTYwOTI1NzMzYmE4MmVkMGRjNjFkZTUiLCJpYXQiOjE3Njc5NDMyMjUsImV4cCI6MTc3MDUzNTIyNSwidHlwZSI6InJlZnJlc2gifQ.cfbeK9uOcv7rDXwi13yOV1nJuh4WWaQRz91vVSJ4WCY",
+            "expires": "2026-02-08T07:20:25.056Z"
+        }
+    },
+    "userPermissions": [
+        "getUsers",
+        "manageUsers",
+        "getPartners",
+        "managePartners",
+        "getPartnerships",
+        "managePartnerships",
+        "getCertificates",
+        "manageCertificates",
+        "getIncomingFiles",
+        "manageIncomingFiles",
+        "manageFiles",
+        "getAck997",
+        "manageAck997"
+    ]
+}

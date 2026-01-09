@@ -1,0 +1,13 @@
+{
+    "role": "readOnlyUser",
+    "isEmailVerified": true,
+    "isActive": true,
+    "blocked": false,
+    "blockedReason": "",
+    "blockedBy": "system",
+    "name": "UpdatedUser-b7a201ec-efc3-494d-b99a-522612b4a2d5",
+    "email": "update0250eb67-9828-4ae2-b2e9-03d05d831a75@example.com",
+    "createdAt": "2026-01-09T05:15:10.645Z",
+    "updatedAt": "2026-01-09T05:15:11.240Z",
+    "id": "69608ede33ba82ed0dc61c2f"
+}

@@ -1,0 +1,40 @@
+{
+    "user": {
+        "role": "superadmin",
+        "isEmailVerified": true,
+        "isActive": true,
+        "blocked": false,
+        "blockedReason": "",
+        "blockedBy": "system",
+        "name": "Jayansh TestReal",
+        "email": "srivastavam9711@gmail.com",
+        "createdAt": "2026-01-07T09:44:56.904Z",
+        "updatedAt": "2026-01-07T09:44:56.904Z",
+        "id": "695e2b1833ba82ed0dc5f3cb"
+    },
+    "tokens": {
+        "access": {
+            "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OTVlMmIxODMzYmE4MmVkMGRjNWYzY2IiLCJpYXQiOjE3Njc5MzU2NzUsImV4cCI6MTc2Nzk1MDA3NSwidHlwZSI6ImFjY2VzcyJ9.amz3x146I3BgaTHHmpjAQ4zKbxqdph0YP6HT0Ccqe-U",
+            "expires": "2026-01-09T09:14:35.082Z"
+        },
+        "refresh": {
+            "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OTVlMmIxODMzYmE4MmVkMGRjNWYzY2IiLCJpYXQiOjE3Njc5MzU2NzUsImV4cCI6MTc3MDUyNzY3NSwidHlwZSI6InJlZnJlc2gifQ.8Eqn3EgQau6Zk7Rx07GcV_Ej1-v6TIBQJmo5JkGK7o0",
+            "expires": "2026-02-08T05:14:35.083Z"
+        }
+    },
+    "userPermissions": [
+        "getUsers",
+        "manageUsers",
+        "getPartners",
+        "managePartners",
+        "getPartnerships",
+        "managePartnerships",
+        "getCertificates",
+        "manageCertificates",
+        "getIncomingFiles",
+        "manageIncomingFiles",
+        "manageFiles",
+        "getAck997",
+        "manageAck997"
+    ]
+}

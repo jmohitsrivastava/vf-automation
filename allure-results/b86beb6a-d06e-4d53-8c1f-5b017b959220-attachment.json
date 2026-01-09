@@ -1,0 +1,53 @@
+{
+    "partner": {
+        "error": {
+            "latest": {
+                "retryCount": 1,
+                "isPersistent": false
+            },
+            "history": [
+                
+            ]
+        },
+        "certificate_signin": null,
+        "certificate_encrytion": null,
+        "certificateId": null,
+        "partnershipId": null,
+        "myCompany": "VentraFlowTest",
+        "status": "saved",
+        "isaIdentifier": [
+            "123456789"
+        ],
+        "gsIdentifier": [
+            "987654321"
+        ],
+        "name": "TestPartner-66afe4b7-66c7-4ae1-ad47-7f4865200e3a",
+        "as2Id": "AS2-63e3a7ff-72f7-4440-8c67-0d9bf32c029e",
+        "x509Alias": "alias-b0fde1ef-6073-40bb-9a6b-da1cd51ebc69",
+        "email": "test+10173adb-3415-44cb-834c-6def214b6172@mail.com",
+        "isaQualifier": "ZZ",
+        "updatedBy": "srivastavam971@gmail.com",
+        "createdBy": "srivastavam971@gmail.com",
+        "outboxPath": "/home/ubuntu/vf-as2/data/outbox/AS2-63e3a7ff-72f7-4440-8c67-0d9bf32c029e",
+        "createdAt": "2026-01-09T07:21:46.585Z",
+        "updatedAt": "2026-01-09T07:21:46.585Z",
+        "id": "6960ac8a2a8b69cf6fe9f966"
+    },
+    "descriptions": {
+        "name": "Partner identifier",
+        "as2Id": "AS2 protocol identifier used in message headers.",
+        "x509Alias": "Primary certificate alias stored in keystore (deprecated, use x509AliasSigning).",
+        "email": "Notification email address for partner contacts.",
+        "x509AliasFallback": "Optional fallback certificate alias for rotations (deprecated, use x509AliasSigningFallback).",
+        "x509AliasSigning": "Signing certificate alias stored in keystore (for signing outbound messages and decrypting inbound messages).",
+        "x509AliasEncryption": "Encryption certificate alias stored in keystore (for encrypting outbound messages and verifying inbound signatures).",
+        "certificateSigning": "Reference to signing Certificate document.",
+        "certificateEncryption": "Reference to encryption Certificate document.",
+        "myCompany": "Indicates the owning company label stored with the partner.",
+        "status": "Partner status: saved (created), registered (registered with AS2), active (ready for sending/receiving), inactive (suspended/disabled).",
+        "isaQualifier": "ISA qualifier (ISA-05/ISA-07) used in EDI interchange headers (e.g., \"01\" for DUNS, \"ZZ\" for mutually defined).",
+        "isaIdentifier": "Array of ISA identifiers (ISA-06/ISA-08) used in EDI interchange headers to identify the partner. One AS2 ID can have multiple ISA identifiers.",
+        "gsIdentifier": "Array of GS identifiers (GS-02/GS-03) used in EDI functional group headers to identify the partner at application level. One AS2 ID can have multiple GS identifiers.",
+        "outboxPath": "Auto-generated outbox directory path for this partner. Format: {basePath}/outbox/{as2Id}."
+    }
+}

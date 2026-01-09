@@ -1,0 +1,581 @@
+{
+    "results": [
+        {
+            "certificate": {
+                "format": "X.509",
+                "type": "public",
+                "data": "-----BEGIN CERTIFICATE-----\r\nMIIDcTCCAlmgAwIBAgIIInFBZ0N5XtgwDQYJKoZIhvcNAQEMBQAwZzELMAkGA1UE\r\nBhMCSU4xCzAJBgNVBAgTAktBMRIwEAYDVQQHEwlCYW5nYWxvcmUxFTATBgNVBAoT\r\nDFBhcnRuZXJPcmcwNTEMMAoGA1UECxMDQVMyMRIwEAYDVQQDEwlQYXJ0bmVyMDUw\r\nHhcNMjUxMjEzMDkyOTIxWhcNMjYxMjEzMDkyOTIxWjBnMQswCQYDVQQGEwJJTjEL\r\nMAkGA1UECBMCS0ExEjAQBgNVBAcTCUJhbmdhbG9yZTEVMBMGA1UEChMMUGFydG5l\r\nck9yZzA1MQwwCgYDVQQLEwNBUzIxEjAQBgNVBAMTCVBhcnRuZXIwNTCCASIwDQYJ\r\nKoZIhvcNAQEBBQADggEPADCCAQoCggEBALsPsmuwRB5WWjoRiCGmeODSg8W73QWl\r\ncIN1B1l2293cOVeSUPLDUfm5niJEt8syPSHqgLR2NlROsz9z4JCG1wtOzjX+2iyd\r\nD8xHFRFgwJ6UU92zgPhB4d+/VZ0ek48j60/Phsw1HCIXqpezIprV46o03DeBGvyI\r\n4y/giECDIhgjjIiXLjvEEfIIgUF4gjzZlJIDAyo/wmEgreWnQBX/nbyvDtV1ZfXm\r\nLZD8dlpSTr6Hztne4jSgiUQ4/4yEmsRn9U/fO6mwghSb1WbvlIUQwZ4Ot6b/ZOmu\r\nQa4R/3Oj3JyvWjFFnlUSevEuKlo72wLNUw+1L+fwp4WMl5EASUwkBAUCAwEAAaMh\r\nMB8wHQYDVR0OBBYEFFevsKmCxbzzsaV8bCkouKlCa3ZUMA0GCSqGSIb3DQEBDAUA\r\nA4IBAQAjX+AS5VT+Wqg3dtW6qM9bU11Q7B0zlYZyYSsdoE2iL8bQKRy9n7h84Qm+\r\n0KA6GW6Ofglti4zE/lcMLnmZcjBhsOin9sPUqNxHPkR2FQCDGHDsbb1M1mGBPvK0\r\ndcmdOWoNI8yjwFvOFIVggvbUshZUsCrJAUeMzR89/502Pb2G8wts9nf+bHKyu3AM\r\nKsSPUefJWuPyM45+1CVXF/LcxkCCNh1pctd3WM4Vxce31V6hy7cYzTSxl83a2Vmm\r\n02fjn3HzEMrSkK0WxAN5aJ1Ya/7UYol8wcqV5I5fKg0eqhfZtGy1erA0FWimS/Tj\r\nBz0S1fT3ruHr35E3QnQx58rpVhNP\r\n-----END CERTIFICATE-----\r\n",
+                "raw": "MIIDcTCCAlmgAwIBAgIIInFBZ0N5XtgwDQYJKoZIhvcNAQEMBQAwZzELMAkGA1UEBhMCSU4xCzAJBgNVBAgTAktBMRIwEAYDVQQHEwlCYW5nYWxvcmUxFTATBgNVBAoTDFBhcnRuZXJPcmcwNTEMMAoGA1UECxMDQVMyMRIwEAYDVQQDEwlQYXJ0bmVyMDUwHhcNMjUxMjEzMDkyOTIxWhcNMjYxMjEzMDkyOTIxWjBnMQswCQYDVQQGEwJJTjELMAkGA1UECBMCS0ExEjAQBgNVBAcTCUJhbmdhbG9yZTEVMBMGA1UEChMMUGFydG5lck9yZzA1MQwwCgYDVQQLEwNBUzIxEjAQBgNVBAMTCVBhcnRuZXIwNTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALsPsmuwRB5WWjoRiCGmeODSg8W73QWlcIN1B1l2293cOVeSUPLDUfm5niJEt8syPSHqgLR2NlROsz9z4JCG1wtOzjX+2iydD8xHFRFgwJ6UU92zgPhB4d+/VZ0ek48j60/Phsw1HCIXqpezIprV46o03DeBGvyI4y/giECDIhgjjIiXLjvEEfIIgUF4gjzZlJIDAyo/wmEgreWnQBX/nbyvDtV1ZfXmLZD8dlpSTr6Hztne4jSgiUQ4/4yEmsRn9U/fO6mwghSb1WbvlIUQwZ4Ot6b/ZOmuQa4R/3Oj3JyvWjFFnlUSevEuKlo72wLNUw+1L+fwp4WMl5EASUwkBAUCAwEAAaMhMB8wHQYDVR0OBBYEFFevsKmCxbzzsaV8bCkouKlCa3ZUMA0GCSqGSIb3DQEBDAUAA4IBAQAjX+AS5VT+Wqg3dtW6qM9bU11Q7B0zlYZyYSsdoE2iL8bQKRy9n7h84Qm+0KA6GW6Ofglti4zE/lcMLnmZcjBhsOin9sPUqNxHPkR2FQCDGHDsbb1M1mGBPvK0dcmdOWoNI8yjwFvOFIVggvbUshZUsCrJAUeMzR89/502Pb2G8wts9nf+bHKyu3AMKsSPUefJWuPyM45+1CVXF/LcxkCCNh1pctd3WM4Vxce31V6hy7cYzTSxl83a2Vmm02fjn3HzEMrSkK0WxAN5aJ1Ya/7UYol8wcqV5I5fKg0eqhfZtGy1erA0FWimS/TjBz0S1fT3ruHr35E3QnQx58rpVhNP",
+                "subject": "CN=Partner05, OU=AS2, O=PartnerOrg05, L=Bangalore, ST=KA, C=IN",
+                "issuer": "CN=Partner05, OU=AS2, O=PartnerOrg05, L=Bangalore, ST=KA, C=IN",
+                "serialNumber": "2271416743795ed8",
+                "validFrom": "2025-12-13T09:29:21.000Z",
+                "validTo": "2026-12-13T09:29:21.000Z",
+                "algorithm": "SHA384withRSA",
+                "keySize": 2048
+            },
+            "metadata": {
+                "importedFrom": "file",
+                "tags": [
+                    
+                ],
+                "importedAt": "2026-01-08T08:30:31.757Z",
+                "importedBy": "admin@infinitybeyonds.com",
+                "notes": "Original file: partnercert05.crt"
+            },
+            "usage": {
+                "encryption": true,
+                "signing": true,
+                "verification": true,
+                "decryption": true
+            },
+            "error": {
+                "latest": {
+                    "retryCount": 1,
+                    "isPersistent": false
+                },
+                "history": [
+                    
+                ]
+            },
+            "isActive": false,
+            "isExpired": false,
+            "partnerId": {
+                "name": "trading_partner_21",
+                "as2Id": "trading_partner_21",
+                "email": "trading_partner_21@gmail.com",
+                "id": "695f6b1433ba82ed0dc6091c"
+            },
+            "alias": "trading_partner_21-encrypt",
+            "createdBy": "admin@infinitybeyonds.com",
+            "updatedBy": "admin@infinitybeyonds.com",
+            "createdAt": "2026-01-08T08:30:31.759Z",
+            "updatedAt": "2026-01-09T06:09:47.458Z",
+            "id": "695f6b2733ba82ed0dc60933"
+        },
+        {
+            "certificate": {
+                "format": "X.509",
+                "type": "public",
+                "data": "-----BEGIN CERTIFICATE-----\r\nMIIDZzCCAk+gAwIBAgIIO+aenCAu2wswDQYJKoZIhvcNAQEMBQAwYjELMAkGA1UE\r\nBhMCSU4xDjAMBgNVBAgTBVN0YXRlMQ0wCwYDVQQHEwRDaXR5MRIwEAYDVQQKEwlN\r\neUNvbXBhbnkxCzAJBgNVBAsTAklUMRMwEQYDVQQDEwpNeUNvbXBhbnk4MB4XDTI1\r\nMTIxMzA4MjkzOFoXDTI2MTIxMzA4MjkzOFowYjELMAkGA1UEBhMCSU4xDjAMBgNV\r\nBAgTBVN0YXRlMQ0wCwYDVQQHEwRDaXR5MRIwEAYDVQQKEwlNeUNvbXBhbnkxCzAJ\r\nBgNVBAsTAklUMRMwEQYDVQQDEwpNeUNvbXBhbnk4MIIBIjANBgkqhkiG9w0BAQEF\r\nAAOCAQ8AMIIBCgKCAQEAqKxLpaybhRPnRtXrgyAnDvUhorrX9SnzE+5uj3iPVXE+\r\nLv0U8pykcZr24iATM0LE0zNLWcWkhcCu15SVUP2Gd5ghNKq3TaLTHuQ8yEJkTxri\r\nk58IOgFAiM8r1ggG4ev0IvCyVQC62IBK39D3vldFfuhfA5D99yB8llA7wRMtGwZ9\r\ni0mLuxb4Ilh1kRy4ROx97E3T2tSU+pI6xEY9D1GNqDPvxjDxyP05V+SUfADHNgDz\r\n5Ob6E3pvCMmtjnSrng/Hn/+ajLWKkJAAj78L3vim47X3ffKbW3na4b4Kuor4odu2\r\nCsJ8bFhGiZw+Mo25YiYqdTrZrPA36avAUwmM6TElwQIDAQABoyEwHzAdBgNVHQ4E\r\nFgQUdowJk8KpitDNt2W2I2XCt2vLgEkwDQYJKoZIhvcNAQEMBQADggEBAEI5El0d\r\nhNahFRHkw1csLBtbBP31mPLGagoU1xjJOfY4hZF7avYz9kgE1jYSzX+xE/ubeIzf\r\nGLjocQaun6ypKadUGkFTOrQjvhIpuHzJSFtXPB0uqjpRfjjarg+MSDqZFIw2b9PZ\r\nlBO6hC1cGP6ESu8abCAJ0QreUDOPepiu61oZ34VGsSeJIwXoeJwxx+o5R+Hr7WMR\r\nRMVYlNhpwZwGCXHslFhbUkOdFGP4D4w9s4waPZJ+LRDFZWshSvKKe1v64ydrGEiF\r\nlrVHq4wOz4SvfuisQFUmXbwFfKklBHm2QRd8Xp082jcVuJB+cRYqNJkbrJ6vu00V\r\n9uRauKKRuqcnRR0=\r\n-----END CERTIFICATE-----\r\n",
+                "raw": "MIIDZzCCAk+gAwIBAgIIO+aenCAu2wswDQYJKoZIhvcNAQEMBQAwYjELMAkGA1UEBhMCSU4xDjAMBgNVBAgTBVN0YXRlMQ0wCwYDVQQHEwRDaXR5MRIwEAYDVQQKEwlNeUNvbXBhbnkxCzAJBgNVBAsTAklUMRMwEQYDVQQDEwpNeUNvbXBhbnk4MB4XDTI1MTIxMzA4MjkzOFoXDTI2MTIxMzA4MjkzOFowYjELMAkGA1UEBhMCSU4xDjAMBgNVBAgTBVN0YXRlMQ0wCwYDVQQHEwRDaXR5MRIwEAYDVQQKEwlNeUNvbXBhbnkxCzAJBgNVBAsTAklUMRMwEQYDVQQDEwpNeUNvbXBhbnk4MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqKxLpaybhRPnRtXrgyAnDvUhorrX9SnzE+5uj3iPVXE+Lv0U8pykcZr24iATM0LE0zNLWcWkhcCu15SVUP2Gd5ghNKq3TaLTHuQ8yEJkTxrik58IOgFAiM8r1ggG4ev0IvCyVQC62IBK39D3vldFfuhfA5D99yB8llA7wRMtGwZ9i0mLuxb4Ilh1kRy4ROx97E3T2tSU+pI6xEY9D1GNqDPvxjDxyP05V+SUfADHNgDz5Ob6E3pvCMmtjnSrng/Hn/+ajLWKkJAAj78L3vim47X3ffKbW3na4b4Kuor4odu2CsJ8bFhGiZw+Mo25YiYqdTrZrPA36avAUwmM6TElwQIDAQABoyEwHzAdBgNVHQ4EFgQUdowJk8KpitDNt2W2I2XCt2vLgEkwDQYJKoZIhvcNAQEMBQADggEBAEI5El0dhNahFRHkw1csLBtbBP31mPLGagoU1xjJOfY4hZF7avYz9kgE1jYSzX+xE/ubeIzfGLjocQaun6ypKadUGkFTOrQjvhIpuHzJSFtXPB0uqjpRfjjarg+MSDqZFIw2b9PZlBO6hC1cGP6ESu8abCAJ0QreUDOPepiu61oZ34VGsSeJIwXoeJwxx+o5R+Hr7WMRRMVYlNhpwZwGCXHslFhbUkOdFGP4D4w9s4waPZJ+LRDFZWshSvKKe1v64ydrGEiFlrVHq4wOz4SvfuisQFUmXbwFfKklBHm2QRd8Xp082jcVuJB+cRYqNJkbrJ6vu00V9uRauKKRuqcnRR0=",
+                "subject": "CN=MyCompany8, OU=IT, O=MyCompany, L=City, ST=State, C=IN",
+                "issuer": "CN=MyCompany8, OU=IT, O=MyCompany, L=City, ST=State, C=IN",
+                "serialNumber": "3be69e9c202edb0b",
+                "validFrom": "2025-12-13T08:29:38.000Z",
+                "validTo": "2026-12-13T08:29:38.000Z",
+                "algorithm": "SHA384withRSA",
+                "keySize": 2048
+            },
+            "metadata": {
+                "importedFrom": "file",
+                "tags": [
+                    
+                ],
+                "importedAt": "2026-01-08T08:30:31.175Z",
+                "importedBy": "admin@infinitybeyonds.com",
+                "notes": "Original file: mycert8.crt"
+            },
+            "usage": {
+                "encryption": true,
+                "signing": true,
+                "verification": true,
+                "decryption": true
+            },
+            "error": {
+                "latest": {
+                    "retryCount": 1,
+                    "isPersistent": false
+                },
+                "history": [
+                    
+                ]
+            },
+            "isActive": false,
+            "isExpired": false,
+            "partnerId": {
+                "name": "trading_partner_21",
+                "as2Id": "trading_partner_21",
+                "email": "trading_partner_21@gmail.com",
+                "id": "695f6b1433ba82ed0dc6091c"
+            },
+            "alias": "trading_partner_21-sign",
+            "createdBy": "admin@infinitybeyonds.com",
+            "updatedBy": "admin@infinitybeyonds.com",
+            "createdAt": "2026-01-08T08:30:31.178Z",
+            "updatedAt": "2026-01-09T06:09:47.448Z",
+            "id": "695f6b2733ba82ed0dc6092a"
+        },
+        {
+            "certificate": {
+                "format": "X.509",
+                "type": "public",
+                "data": "-----BEGIN CERTIFICATE-----\r\nMIIDsjCCApqgAwIBAgIJAM5ZRFLgeZgxMA0GCSqGSIb3DQEBCwUAMIGGMQswCQYD\r\nVQQGEwJVUzELMAkGA1UECBMCTlkxETAPBgNVBAcTCE5ldyBZb3JrMRkwFwYDVQQK\r\nExBNdWx0aUNlcnRQYXJ0bmVyMRYwFAYDVQQLEw1JVCBEZXBhcnRtZW50MSQwIgYD\r\nVQQDExtNdWx0aUNlcnRQYXJ0bmVyIEVuY3J5cHRpb24wHhcNMjYwMTA3MTMzNDE3\r\nWhcNMzMxMjE2MTMzNDE3WjCBhjELMAkGA1UEBhMCVVMxCzAJBgNVBAgTAk5ZMREw\r\nDwYDVQQHEwhOZXcgWW9yazEZMBcGA1UEChMQTXVsdGlDZXJ0UGFydG5lcjEWMBQG\r\nA1UECxMNSVQgRGVwYXJ0bWVudDEkMCIGA1UEAxMbTXVsdGlDZXJ0UGFydG5lciBF\r\nbmNyeXB0aW9uMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAn4WFbMww\r\n1zSKMkGXQEq4OUVoSA5RZHRkM0TxzMIhza75BRMLUDIkULXSiSd0M76+0T5hAOnj\r\njTsrD3U1DZGkvjVpMaNEjXR6DNCIpdJerdb9k10WEs3CfT90HWSLsP2FM+dxeSI8\r\nxQRy+b4yb4I6AAr0XS7T0IlESpntuxt9dD+XD/FWb3dqIpYZ/qhN558CoXRWMeOy\r\nPMSzyl78cfXVXKw4I7SZ6K7y0ceDDGPiLOHiTCnB7LyzdPgZ4sVFKrxb+hwv6NRc\r\nLdlNL+Z1rzmcchoCssrmhkhZAmEVtxsyU93rjmKKh6N4mHp5K7O/ZZ/CFTLV5AgK\r\nt6zHqLIvH+MCjwIDAQABoyEwHzAdBgNVHQ4EFgQUHvTDhHp8gMAZEjCnDB8pWFRR\r\nkJwwDQYJKoZIhvcNAQELBQADggEBAJGAP6FooZ3XertW3esomDKFWUKbyXmBfuZO\r\n2a/o6NFCphJzAbpzE7kRztKswXfY+1L+1M+eP+Ot4mo0u7Uy90TgsgwDCOJUAkTs\r\nyrg0S7Lt/B559ODGuVdIwdPRrIvtL7hmekmBNS+qxUqkfcJjieMBDoyRdkU583ap\r\n7aLoZ4jbyj0A0w3Ez0lcqNulJ9BM//JOMzEDXSeCYNEdU5xlzAUeFF7Arj2SxPJ9\r\n6S/FXsdUyR755RN0dSVJkxK78MmWga2g+aynqU7WLbFBIpjDDMVEgZ3LrbipTjAg\r\nCe2SYs57j1cqHJZCZVxzrxEAFeelAgrBDmNl1YURdj4iOe3YpTM=\r\n-----END CERTIFICATE-----\r\n",
+                "raw": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tDQpNSUlEc2pDQ0FwcWdBd0lCQWdJSkFNNVpSRkxnZVpneE1BMEdDU3FHU0liM0RRRUJDd1VBTUlHR01Rc3dDUVlEDQpWUVFHRXdKVlV6RUxNQWtHQTFVRUNCTUNUbGt4RVRBUEJnTlZCQWNUQ0U1bGR5QlpiM0pyTVJrd0Z3WURWUVFLDQpFeEJOZFd4MGFVTmxjblJRWVhKMGJtVnlNUll3RkFZRFZRUUxFdzFKVkNCRVpYQmhjblJ0Wlc1ME1TUXdJZ1lEDQpWUVFERXh0TmRXeDBhVU5sY25SUVlYSjBibVZ5SUVWdVkzSjVjSFJwYjI0d0hoY05Nall3TVRBM01UTXpOREUzDQpXaGNOTXpNeE1qRTJNVE16TkRFM1dqQ0JoakVMTUFrR0ExVUVCaE1DVlZNeEN6QUpCZ05WQkFnVEFrNVpNUkV3DQpEd1lEVlFRSEV3aE9aWGNnV1c5eWF6RVpNQmNHQTFVRUNoTVFUWFZzZEdsRFpYSjBVR0Z5ZEc1bGNqRVdNQlFHDQpBMVVFQ3hNTlNWUWdSR1Z3WVhKMGJXVnVkREVrTUNJR0ExVUVBeE1iVFhWc2RHbERaWEowVUdGeWRHNWxjaUJGDQpibU55ZVhCMGFXOXVNSUlCSWpBTkJna3Foa2lHOXcwQkFRRUZBQU9DQVE4QU1JSUJDZ0tDQVFFQW40V0ZiTXd3DQoxelNLTWtHWFFFcTRPVVZvU0E1UlpIUmtNMFR4ek1JaHphNzVCUk1MVURJa1VMWFNpU2QwTTc2KzBUNWhBT25qDQpqVHNyRDNVMURaR2t2alZwTWFORWpYUjZETkNJcGRKZXJkYjlrMTBXRXMzQ2ZUOTBIV1NMc1AyRk0rZHhlU0k4DQp4UVJ5K2I0eWI0STZBQXIwWFM3VDBJbEVTcG50dXh0OWREK1hEL0ZXYjNkcUlwWVovcWhONTU4Q29YUldNZU95DQpQTVN6eWw3OGNmWFZYS3c0STdTWjZLN3kwY2VEREdQaUxPSGlUQ25CN0x5emRQZ1o0c1ZGS3J4Yitod3Y2TlJjDQpMZGxOTCtaMXJ6bWNjaG9Dc3NybWhraFpBbUVWdHhzeVU5M3JqbUtLaDZONG1IcDVLN08vWlovQ0ZUTFY1QWdLDQp0NnpIcUxJdkgrTUNqd0lEQVFBQm95RXdIekFkQmdOVkhRNEVGZ1FVSHZURGhIcDhnTUFaRWpDbkRCOHBXRlJSDQprSnd3RFFZSktvWklodmNOQVFFTEJRQURnZ0VCQUpHQVA2Rm9vWjNYZXJ0VzNlc29tREtGV1VLYnlYbUJmdVpPDQoyYS9vNk5GQ3BoSnpBYnB6RTdrUnp0S3N3WGZZKzFMKzFNK2VQK090NG1vMHU3VXk5MFRnc2d3RENPSlVBa1RzDQp5cmcwUzdMdC9CNTU5T0RHdVZkSXdkUFJySXZ0TDdobWVrbUJOUytxeFVxa2ZjSmppZU1CRG95UmRrVTU4M2FwDQo3YUxvWjRqYnlqMEEwdzNFejBsY3FOdWxKOUJNLy9KT016RURYU2VDWU5FZFU1eGx6QVVlRkY3QXJqMlN4UEo5DQo2Uy9GWHNkVXlSNzU1Uk4wZFNWSmt4Szc4TW1XZ2EyZytheW5xVTdXTGJGQklwakRETVZFZ1ozTHJiaXBUakFnDQpDZTJTWXM1N2oxY3FISlpDWlZ4enJ4RUFGZWVsQWdyQkRtTmwxWVVSZGo0aU9lM1lwVE09DQotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tDQo=",
+                "subject": "CN=MultiCertPartner Encryption, OU=IT Department, O=MultiCertPartner, L=New York, ST=NY, C=US",
+                "issuer": "CN=MultiCertPartner Encryption, OU=IT Department, O=MultiCertPartner, L=New York, ST=NY, C=US",
+                "serialNumber": "00ce594452e0799831",
+                "validFrom": "2026-01-07T13:34:17.000Z",
+                "validTo": "2033-12-16T13:34:17.000Z",
+                "algorithm": "SHA256withRSA",
+                "keySize": 2048
+            },
+            "metadata": {
+                "importedFrom": "file",
+                "tags": [
+                    
+                ],
+                "importedAt": "2026-01-07T13:53:00.832Z",
+                "importedBy": "tarun.nohria@cencora.com",
+                "notes": "Original file: multicertpartner-encrypt.cer"
+            },
+            "usage": {
+                "encryption": true,
+                "signing": true,
+                "verification": true,
+                "decryption": true
+            },
+            "error": {
+                "latest": {
+                    "retryCount": 1,
+                    "isPersistent": false
+                },
+                "history": [
+                    
+                ]
+            },
+            "isActive": false,
+            "isExpired": false,
+            "partnerId": {
+                "name": "MultiCertPartner",
+                "as2Id": "MultiCertPartner_OID",
+                "email": "as2msgs@multicertpartner.com",
+                "id": "695e649f33ba82ed0dc5fe9b"
+            },
+            "alias": "multicertpartner-encrypt",
+            "createdBy": "tarun.nohria@cencora.com",
+            "updatedBy": "tarun.nohria@cencora.com",
+            "createdAt": "2026-01-07T13:53:00.834Z",
+            "updatedAt": "2026-01-09T06:09:51.891Z",
+            "id": "695e653c33ba82ed0dc5fea9"
+        },
+        {
+            "certificate": {
+                "format": "X.509",
+                "type": "public",
+                "data": "-----BEGIN CERTIFICATE-----\r\nMIIDqzCCApOgAwIBAgIIP/0hwIKUH3swDQYJKoZIhvcNAQELBQAwgYMxCzAJBgNV\r\nBAYTAlVTMQswCQYDVQQIEwJOWTERMA8GA1UEBxMITmV3IFlvcmsxGTAXBgNVBAoT\r\nEE11bHRpQ2VydFBhcnRuZXIxFjAUBgNVBAsTDUlUIERlcGFydG1lbnQxITAfBgNV\r\nBAMTGE11bHRpQ2VydFBhcnRuZXIgU2lnbmluZzAeFw0yNjAxMDcxMzM0MDNaFw0z\r\nMzEyMTYxMzM0MDNaMIGDMQswCQYDVQQGEwJVUzELMAkGA1UECBMCTlkxETAPBgNV\r\nBAcTCE5ldyBZb3JrMRkwFwYDVQQKExBNdWx0aUNlcnRQYXJ0bmVyMRYwFAYDVQQL\r\nEw1JVCBEZXBhcnRtZW50MSEwHwYDVQQDExhNdWx0aUNlcnRQYXJ0bmVyIFNpZ25p\r\nbmcwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCl7l15X5k512DlsofR\r\nya12VCaZVm1WEb28uC9gWEshJjfEjZQTeyuxB/KY0auwRKFEQc9gZn2HrhDOYv/O\r\nVs+/0xQFCAmYNuDljckegm8ql81NR6W0G7UgPDGBlt6TUQC1MAhcESjLK8aEl/xU\r\neW5trofvq7+5Rx84EJ+g3FuRlzaOXN9BF6f3crkwWAdK4Y9XHK1orGaGledNGNTw\r\n51kHI1IjcLu+mTTYejYSGHIhz7MZwz/ZRBzl16MHM9GZMvpr3zpYYJ1ik9Sijq8a\r\nTRWs6ejGbJQ7IEEWLEIWclsoHP2sqlr0OiP3+rzb1Crj9nDDJOX+oTt1RgGrBwVs\r\nOHOJAgMBAAGjITAfMB0GA1UdDgQWBBT34revrptPIRB8uMA/moYUJ/XthzANBgkq\r\nhkiG9w0BAQsFAAOCAQEAJEfshiGs5YJF7GyLPrat9IYGT3cU+er2lHa2561BbZbc\r\n7K9PIT6NZJCBjkaYpjORnr9rLOEsjyaLYJusp5lmWWEWD62DRbbarHpN5bLAZO9Y\r\nhQ8KcAuwwQXdAt7gTyFQGiQ3pnCD9ldePjCTgNBfS8bB/FDrlv2CJBZKq6p7InNZ\r\ncyw1x8wJ2Uic3zPbNJkmYZZ9SAXr11cqEZx4RnK66jXoDHKYb/n/+tA/WxuakvRL\r\nQMGnBQYXAa3wQQM6n1OuD8F4ORgF4V2R3PRlL8ktLgmKFmWqW+YPOyR/vnRhKBd6\r\nexmXlcBTKivHmCa7OlOzkMzcmrF0q+9UCia5EugTig==\r\n-----END CERTIFICATE-----\r\n",
+                "raw": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tDQpNSUlEcXpDQ0FwT2dBd0lCQWdJSVAvMGh3SUtVSDNzd0RRWUpLb1pJaHZjTkFRRUxCUUF3Z1lNeEN6QUpCZ05WDQpCQVlUQWxWVE1Rc3dDUVlEVlFRSUV3Sk9XVEVSTUE4R0ExVUVCeE1JVG1WM0lGbHZjbXN4R1RBWEJnTlZCQW9UDQpFRTExYkhScFEyVnlkRkJoY25SdVpYSXhGakFVQmdOVkJBc1REVWxVSUVSbGNHRnlkRzFsYm5ReElUQWZCZ05WDQpCQU1UR0UxMWJIUnBRMlZ5ZEZCaGNuUnVaWElnVTJsbmJtbHVaekFlRncweU5qQXhNRGN4TXpNME1ETmFGdzB6DQpNekV5TVRZeE16TTBNRE5hTUlHRE1Rc3dDUVlEVlFRR0V3SlZVekVMTUFrR0ExVUVDQk1DVGxreEVUQVBCZ05WDQpCQWNUQ0U1bGR5QlpiM0pyTVJrd0Z3WURWUVFLRXhCTmRXeDBhVU5sY25SUVlYSjBibVZ5TVJZd0ZBWURWUVFMDQpFdzFKVkNCRVpYQmhjblJ0Wlc1ME1TRXdId1lEVlFRREV4aE5kV3gwYVVObGNuUlFZWEowYm1WeUlGTnBaMjVwDQpibWN3Z2dFaU1BMEdDU3FHU0liM0RRRUJBUVVBQTRJQkR3QXdnZ0VLQW9JQkFRQ2w3bDE1WDVrNTEyRGxzb2ZSDQp5YTEyVkNhWlZtMVdFYjI4dUM5Z1dFc2hKamZFalpRVGV5dXhCL0tZMGF1d1JLRkVRYzlnWm4ySHJoRE9Zdi9PDQpWcysvMHhRRkNBbVlOdURsamNrZWdtOHFsODFOUjZXMEc3VWdQREdCbHQ2VFVRQzFNQWhjRVNqTEs4YUVsL3hVDQplVzV0cm9mdnE3KzVSeDg0RUorZzNGdVJsemFPWE45QkY2ZjNjcmt3V0FkSzRZOVhISzFvckdhR2xlZE5HTlR3DQo1MWtISTFJamNMdSttVFRZZWpZU0dISWh6N01ad3ovWlJCemwxNk1ITTlHWk12cHIzenBZWUoxaWs5U2lqcThhDQpUUldzNmVqR2JKUTdJRUVXTEVJV2Nsc29IUDJzcWxyME9pUDMrcnpiMUNyajluRERKT1grb1R0MVJnR3JCd1ZzDQpPSE9KQWdNQkFBR2pJVEFmTUIwR0ExVWREZ1FXQkJUMzRyZXZycHRQSVJCOHVNQS9tb1lVSi9YdGh6QU5CZ2txDQpoa2lHOXcwQkFRc0ZBQU9DQVFFQUpFZnNoaUdzNVlKRjdHeUxQcmF0OUlZR1QzY1UrZXIybEhhMjU2MUJiWmJjDQo3SzlQSVQ2TlpKQ0Jqa2FZcGpPUm5yOXJMT0VzanlhTFlKdXNwNWxtV1dFV0Q2MkRSYmJhckhwTjViTEFaTzlZDQpoUThLY0F1d3dRWGRBdDdnVHlGUUdpUTNwbkNEOWxkZVBqQ1RnTkJmUzhiQi9GRHJsdjJDSkJaS3E2cDdJbk5aDQpjeXcxeDh3SjJVaWMzelBiTkprbVlaWjlTQVhyMTFjcUVaeDRSbks2NmpYb0RIS1liL24vK3RBL1d4dWFrdlJMDQpRTUduQlFZWEFhM3dRUU02bjFPdUQ4RjRPUmdGNFYyUjNQUmxMOGt0TGdtS0ZtV3FXK1lQT3lSL3ZuUmhLQmQ2DQpleG1YbGNCVEtpdkhtQ2E3T2xPemtNemNtckYwcSs5VUNpYTVFdWdUaWc9PQ0KLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQ0K",
+                "subject": "CN=MultiCertPartner Signing, OU=IT Department, O=MultiCertPartner, L=New York, ST=NY, C=US",
+                "issuer": "CN=MultiCertPartner Signing, OU=IT Department, O=MultiCertPartner, L=New York, ST=NY, C=US",
+                "serialNumber": "3ffd21c082941f7b",
+                "validFrom": "2026-01-07T13:34:03.000Z",
+                "validTo": "2033-12-16T13:34:03.000Z",
+                "algorithm": "SHA256withRSA",
+                "keySize": 2048
+            },
+            "metadata": {
+                "importedFrom": "file",
+                "tags": [
+                    
+                ],
+                "importedAt": "2026-01-07T13:52:59.945Z",
+                "importedBy": "tarun.nohria@cencora.com",
+                "notes": "Original file: multicertpartner-sign.cer"
+            },
+            "usage": {
+                "encryption": true,
+                "signing": true,
+                "verification": true,
+                "decryption": true
+            },
+            "error": {
+                "latest": {
+                    "retryCount": 1,
+                    "isPersistent": false
+                },
+                "history": [
+                    
+                ]
+            },
+            "isActive": false,
+            "isExpired": false,
+            "partnerId": {
+                "name": "MultiCertPartner",
+                "as2Id": "MultiCertPartner_OID",
+                "email": "as2msgs@multicertpartner.com",
+                "id": "695e649f33ba82ed0dc5fe9b"
+            },
+            "alias": "multicertpartner-sign",
+            "createdBy": "tarun.nohria@cencora.com",
+            "updatedBy": "tarun.nohria@cencora.com",
+            "createdAt": "2026-01-07T13:52:59.948Z",
+            "updatedAt": "2026-01-09T06:09:51.880Z",
+            "id": "695e653b33ba82ed0dc5fea0"
+        },
+        {
+            "certificate": {
+                "format": "X.509",
+                "type": "public",
+                "data": "-----BEGIN CERTIFICATE-----\r\nMIIDjTCCAnWgAwIBAgIECvaE/jANBgkqhkiG9w0BAQsFADB3MQswCQYDVQQGEwJJ\r\nTjELMAkGA1UECBMCVVAxEDAOBgNVBAcTB0x1Y2tub3cxFzAVBgNVBAoTDlRyYWRp\r\nbmdQYXJ0bmVyMQwwCgYDVQQLEwNFREkxIjAgBgNVBAMTGVRyYWRpbmdQYXJ0bmVy\r\nLUVuY3J5cHRpb24wHhcNMjYwMTA1MTMzNDU3WhcNMzYwMTAzMTMzNDU3WjB3MQsw\r\nCQYDVQQGEwJJTjELMAkGA1UECBMCVVAxEDAOBgNVBAcTB0x1Y2tub3cxFzAVBgNV\r\nBAoTDlRyYWRpbmdQYXJ0bmVyMQwwCgYDVQQLEwNFREkxIjAgBgNVBAMTGVRyYWRp\r\nbmdQYXJ0bmVyLUVuY3J5cHRpb24wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEK\r\nAoIBAQCRuucFo/wiSA07MWQ1r++YTrk3ySuXfCQCmqEv7Nt7KR9Try+TBf+O56OZ\r\ntJCzEMFK8k6Svu0Qa2jHacd/DsCNwp6uNYXkDIJADER593xj3EF4O/1KxOJJDRMY\r\nzjP7/AnF81ENGk/i+PPYdbk2XMpBHeifNrupsFUrDYsohSdMuiThUy20YFXh0t19\r\nDRxpF9u4o6JuJkinNY8fT9O3ZPjpBB7qGJ/sptRdRhVoatyjdVkkrYChKdyxnP1C\r\ncxTC+6Oa5hjvzv73gjxFgnZXb9Uz7Qm3YZNsd2Dl2e7c0kfVC1GW+nkHS1AqZreN\r\nnCB+OUKyMGYE8Hv0f93UITj7rBlhAgMBAAGjITAfMB0GA1UdDgQWBBRqNmxEAXg7\r\n8o/o6nik+m97UTcACzANBgkqhkiG9w0BAQsFAAOCAQEAfj5mG8/rb95WiA5v55WU\r\nUjiYOVjJHgdKmKVmvqakyBmjypAGD+ns6RGP16wQuJommzqE6jcBr0U5m1Kg1dnB\r\nLq3adgkWUj+ZWMSIybBpkW5HUd7IPrdG/xC+GcI9V1jfOJASNxcx5xXnK7ungwVp\r\nfvsfN5H4Q2jAu7j7hhfhhsdyL6xryQvRjXnTbCSm2DiU5RSaukY63TTDKbfleWiJ\r\nGQDi4ryizVWWZwJuHtrF5d1VLiifJGzVLJawaLqBFHYSEWqKlAkBV0npRbBsCEiH\r\nrrO/nUP2xt3SL8hsVtkuThbKQLx6K7vdzDJ8uGkFavNm6Nm85GHgNtf1p/JeECFl\r\n7w==\r\n-----END CERTIFICATE-----\r\n",
+                "raw": "MIIDjTCCAnWgAwIBAgIECvaE/jANBgkqhkiG9w0BAQsFADB3MQswCQYDVQQGEwJJTjELMAkGA1UECBMCVVAxEDAOBgNVBAcTB0x1Y2tub3cxFzAVBgNVBAoTDlRyYWRpbmdQYXJ0bmVyMQwwCgYDVQQLEwNFREkxIjAgBgNVBAMTGVRyYWRpbmdQYXJ0bmVyLUVuY3J5cHRpb24wHhcNMjYwMTA1MTMzNDU3WhcNMzYwMTAzMTMzNDU3WjB3MQswCQYDVQQGEwJJTjELMAkGA1UECBMCVVAxEDAOBgNVBAcTB0x1Y2tub3cxFzAVBgNVBAoTDlRyYWRpbmdQYXJ0bmVyMQwwCgYDVQQLEwNFREkxIjAgBgNVBAMTGVRyYWRpbmdQYXJ0bmVyLUVuY3J5cHRpb24wggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCRuucFo/wiSA07MWQ1r++YTrk3ySuXfCQCmqEv7Nt7KR9Try+TBf+O56OZtJCzEMFK8k6Svu0Qa2jHacd/DsCNwp6uNYXkDIJADER593xj3EF4O/1KxOJJDRMYzjP7/AnF81ENGk/i+PPYdbk2XMpBHeifNrupsFUrDYsohSdMuiThUy20YFXh0t19DRxpF9u4o6JuJkinNY8fT9O3ZPjpBB7qGJ/sptRdRhVoatyjdVkkrYChKdyxnP1CcxTC+6Oa5hjvzv73gjxFgnZXb9Uz7Qm3YZNsd2Dl2e7c0kfVC1GW+nkHS1AqZreNnCB+OUKyMGYE8Hv0f93UITj7rBlhAgMBAAGjITAfMB0GA1UdDgQWBBRqNmxEAXg78o/o6nik+m97UTcACzANBgkqhkiG9w0BAQsFAAOCAQEAfj5mG8/rb95WiA5v55WUUjiYOVjJHgdKmKVmvqakyBmjypAGD+ns6RGP16wQuJommzqE6jcBr0U5m1Kg1dnBLq3adgkWUj+ZWMSIybBpkW5HUd7IPrdG/xC+GcI9V1jfOJASNxcx5xXnK7ungwVpfvsfN5H4Q2jAu7j7hhfhhsdyL6xryQvRjXnTbCSm2DiU5RSaukY63TTDKbfleWiJGQDi4ryizVWWZwJuHtrF5d1VLiifJGzVLJawaLqBFHYSEWqKlAkBV0npRbBsCEiHrrO/nUP2xt3SL8hsVtkuThbKQLx6K7vdzDJ8uGkFavNm6Nm85GHgNtf1p/JeECFl7w==",
+                "subject": "CN=TradingPartner-Encryption, OU=EDI, O=TradingPartner, L=Lucknow, ST=UP, C=IN",
+                "issuer": "CN=TradingPartner-Encryption, OU=EDI, O=TradingPartner, L=Lucknow, ST=UP, C=IN",
+                "serialNumber": "0af684fe",
+                "validFrom": "2026-01-05T13:34:57.000Z",
+                "validTo": "2036-01-03T13:34:57.000Z",
+                "algorithm": "SHA256withRSA",
+                "keySize": 2048
+            },
+            "metadata": {
+                "importedFrom": "file",
+                "tags": [
+                    
+                ],
+                "importedAt": "2026-01-07T10:50:06.939Z",
+                "importedBy": "tarun.nohria@cencora.com",
+                "notes": "Original file: tradingpartner-encryption-public.cer"
+            },
+            "usage": {
+                "encryption": true,
+                "signing": true,
+                "verification": true,
+                "decryption": true
+            },
+            "error": {
+                "latest": {
+                    "retryCount": 1,
+                    "isPersistent": false
+                },
+                "history": [
+                    
+                ]
+            },
+            "isActive": true,
+            "isExpired": false,
+            "partnerId": {
+                "name": "TradingPartner",
+                "as2Id": "TradingPartner_OID",
+                "email": "as2msgs@tradingpartner.com",
+                "id": "695e39e033ba82ed0dc5f6a3"
+            },
+            "alias": "tradingpartner-encrypt",
+            "createdBy": "tarun.nohria@cencora.com",
+            "updatedBy": "tarun.nohria@cencora.com",
+            "createdAt": "2026-01-07T10:50:06.943Z",
+            "updatedAt": "2026-01-07T10:50:06.943Z",
+            "id": "695e3a5e33ba82ed0dc5f6b1"
+        },
+        {
+            "certificate": {
+                "format": "X.509",
+                "type": "public",
+                "data": "-----BEGIN CERTIFICATE-----\r\nMIIDizCCAnOgAwIBAgIIMpydrBPXMeswDQYJKoZIhvcNAQEMBQAwdDELMAkGA1UE\r\nBhMCSU4xCzAJBgNVBAgTAlVQMRAwDgYDVQQHEwdMdWNrbm93MRcwFQYDVQQKEw5U\r\ncmFkaW5nUGFydG5lcjEMMAoGA1UECxMDRURJMR8wHQYDVQQDExZUcmFkaW5nUGFy\r\ndG5lci1TaWduaW5nMB4XDTI2MDEwNTEzMzMzOFoXDTM2MDEwMzEzMzMzOFowdDEL\r\nMAkGA1UEBhMCSU4xCzAJBgNVBAgTAlVQMRAwDgYDVQQHEwdMdWNrbm93MRcwFQYD\r\nVQQKEw5UcmFkaW5nUGFydG5lcjEMMAoGA1UECxMDRURJMR8wHQYDVQQDExZUcmFk\r\naW5nUGFydG5lci1TaWduaW5nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKC\r\nAQEAqlOjkbw/JGp0J0k90zIDSz68kXMxgvnAPHXILOL7Zg5t803/tp9AGfUigLWr\r\ngMH6Bz8W4kFitV8sLPYWISRkkPhnqhSSBKPISPxuZ1WHsr7mwambxy9dYc3Bnoob\r\nrbkOm01LFDJtZ9paQphcn/aYDkWGbdpcjzY2KLlbDwHdAVmG03NWt1zypgAtqB7C\r\nG6FOg338wMce7UZPw019NSKx/kWnc1dFqnJmHc903ebS0mZHJfHrn+jULiKlStB+\r\nyTKBMilIzJaSK8fdOLObE9itjBauh2d5K8/G5UyydWOck7BK+sEudJ+s8uRYqBEW\r\nRRVcpdXE+LFImrZiix7kr1p2zwIDAQABoyEwHzAdBgNVHQ4EFgQUPPfFF6gCjuJ1\r\n9n3im/QooyaedxQwDQYJKoZIhvcNAQEMBQADggEBADF7tyO99pFMp5IK8rOjK4DW\r\nqzi1eZoXi23uqOe00ii2dhFX6FtD0q8/Ds1T9KpK+kxsBvhK84ymmXMpZre/IZPn\r\nKp0OSRxWjeTq+QCBxNU5j2pBZ3Ni+Dav8SLNFKWAMS++TuVSzsCvSeprXDQ2+Oqn\r\n91eDAIqtHmflUjdqSG7sa1JmSY11P451VxLsHQRXYrP2tjjiyc/sDJGGWlbsIW5O\r\nHob+oQlSgno0FgkyKDM55oSNUILS16jUZrnqVZrV04x6vcdapWP24Kb7DJiKM1r0\r\nk2+RtMKCfaTm6R7+L4AwLx0s4w9IE7+lIP6y6gSxyrybPq2RK8kyNn+w4ZKa+u0=\r\n-----END CERTIFICATE-----\r\n",
+                "raw": "MIIDizCCAnOgAwIBAgIIMpydrBPXMeswDQYJKoZIhvcNAQEMBQAwdDELMAkGA1UEBhMCSU4xCzAJBgNVBAgTAlVQMRAwDgYDVQQHEwdMdWNrbm93MRcwFQYDVQQKEw5UcmFkaW5nUGFydG5lcjEMMAoGA1UECxMDRURJMR8wHQYDVQQDExZUcmFkaW5nUGFydG5lci1TaWduaW5nMB4XDTI2MDEwNTEzMzMzOFoXDTM2MDEwMzEzMzMzOFowdDELMAkGA1UEBhMCSU4xCzAJBgNVBAgTAlVQMRAwDgYDVQQHEwdMdWNrbm93MRcwFQYDVQQKEw5UcmFkaW5nUGFydG5lcjEMMAoGA1UECxMDRURJMR8wHQYDVQQDExZUcmFkaW5nUGFydG5lci1TaWduaW5nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqlOjkbw/JGp0J0k90zIDSz68kXMxgvnAPHXILOL7Zg5t803/tp9AGfUigLWrgMH6Bz8W4kFitV8sLPYWISRkkPhnqhSSBKPISPxuZ1WHsr7mwambxy9dYc3BnoobrbkOm01LFDJtZ9paQphcn/aYDkWGbdpcjzY2KLlbDwHdAVmG03NWt1zypgAtqB7CG6FOg338wMce7UZPw019NSKx/kWnc1dFqnJmHc903ebS0mZHJfHrn+jULiKlStB+yTKBMilIzJaSK8fdOLObE9itjBauh2d5K8/G5UyydWOck7BK+sEudJ+s8uRYqBEWRRVcpdXE+LFImrZiix7kr1p2zwIDAQABoyEwHzAdBgNVHQ4EFgQUPPfFF6gCjuJ19n3im/QooyaedxQwDQYJKoZIhvcNAQEMBQADggEBADF7tyO99pFMp5IK8rOjK4DWqzi1eZoXi23uqOe00ii2dhFX6FtD0q8/Ds1T9KpK+kxsBvhK84ymmXMpZre/IZPnKp0OSRxWjeTq+QCBxNU5j2pBZ3Ni+Dav8SLNFKWAMS++TuVSzsCvSeprXDQ2+Oqn91eDAIqtHmflUjdqSG7sa1JmSY11P451VxLsHQRXYrP2tjjiyc/sDJGGWlbsIW5OHob+oQlSgno0FgkyKDM55oSNUILS16jUZrnqVZrV04x6vcdapWP24Kb7DJiKM1r0k2+RtMKCfaTm6R7+L4AwLx0s4w9IE7+lIP6y6gSxyrybPq2RK8kyNn+w4ZKa+u0=",
+                "subject": "CN=TradingPartner-Signing, OU=EDI, O=TradingPartner, L=Lucknow, ST=UP, C=IN",
+                "issuer": "CN=TradingPartner-Signing, OU=EDI, O=TradingPartner, L=Lucknow, ST=UP, C=IN",
+                "serialNumber": "329c9dac13d731eb",
+                "validFrom": "2026-01-05T13:33:38.000Z",
+                "validTo": "2036-01-03T13:33:38.000Z",
+                "algorithm": "SHA384withRSA",
+                "keySize": 2048
+            },
+            "metadata": {
+                "importedFrom": "file",
+                "tags": [
+                    
+                ],
+                "importedAt": "2026-01-07T10:50:06.334Z",
+                "importedBy": "tarun.nohria@cencora.com",
+                "notes": "Original file: tradingpartner-signing-public.cer"
+            },
+            "usage": {
+                "encryption": true,
+                "signing": true,
+                "verification": true,
+                "decryption": true
+            },
+            "error": {
+                "latest": {
+                    "retryCount": 1,
+                    "isPersistent": false
+                },
+                "history": [
+                    
+                ]
+            },
+            "isActive": true,
+            "isExpired": false,
+            "partnerId": {
+                "name": "TradingPartner",
+                "as2Id": "TradingPartner_OID",
+                "email": "as2msgs@tradingpartner.com",
+                "id": "695e39e033ba82ed0dc5f6a3"
+            },
+            "alias": "tradingpartner-sign",
+            "createdBy": "tarun.nohria@cencora.com",
+            "updatedBy": "tarun.nohria@cencora.com",
+            "createdAt": "2026-01-07T10:50:06.337Z",
+            "updatedAt": "2026-01-07T10:50:06.337Z",
+            "id": "695e3a5e33ba82ed0dc5f6a8"
+        },
+        {
+            "certificate": {
+                "format": "X.509",
+                "type": "public",
+                "data": "-----BEGIN CERTIFICATE-----\r\nMIIDEjCCAfqgAwIBAgIJANebKchV+7tfMA0GCSqGSIb3DQEBCwUAMDcxCzAJBgNV\r\nBAYTAlVTMREwDwYDVQQKEwhDaXZpY2FSeDEVMBMGA1UEAwwMQ2l2aWNhUnhfT0lE\r\nMB4XDTI1MTIwNjA4MjAyMloXDTI3MTIwNjA4MjAyMlowNzELMAkGA1UEBhMCVVMx\r\nETAPBgNVBAoTCENpdmljYVJ4MRUwEwYDVQQDDAxDaXZpY2FSeF9PSUQwggEiMA0G\r\nCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCQ2MRXfhqYncOVgqHjv9/wDTkWIjZx\r\n42bf4VRl4rm0JosJ7+kKqJDl+Kv1PrNnoryW39Bc6gI3I1BmHBYpFN3d0u74d+Va\r\nJVhhmndJMBsrVRLfz03B/RrF4NrdNvBNvu7SVmlU0oUm7zpjDAomR+zYXLAd5XkI\r\nn8enBSVsIJwUFd7A4W+J84U2u8pNVO3iNs/jiSrQE4k4KX94/HrPqgqi3LY1bouO\r\nXYM0Nw1E7ZG6ihSw66Fwm1s4acnfsr0Lmb9gvtFrRwz1JFPgKdNcDyIvtLlh5/W5\r\nAdtabWQO37IVdeoXZYLWrCseXj6NxtB5oLve0anQ/JBj7AWedyWH+e3XAgMBAAGj\r\nITAfMB0GA1UdDgQWBBRf7Rv2fKgjjc2SCImIrxclkUGNWDANBgkqhkiG9w0BAQsF\r\nAAOCAQEADh8UUgCwbjQEwih4dUBulrMBJWyhovWWRTzDr0eDiyypHJcDiZQOWsOV\r\nV0uouOhgzrj+dKCPTFlPNz+fW72xCo5IbwEQM8PqYA9JDbhlIfDao+tdtbAphhTv\r\nBtiuU7RHAoNe9lGmVhvCD/62gGOGhue1AuQsMZ9I9O+W16tY79FyiGDOiqzc9K6h\r\njpqnA+Aeqt57jHxv8auZlEzuiB7cL5xC5jHHNkFIFDbIkosl8xir7l0ZyKAexltv\r\nAh8ldGgjP5EpCGudueInnZ2g4cKFAM7rN6myd+YTyLxpgqxIa1BSa66U3WHTVOms\r\nEIraHCDADMoEx2LEiGPxKbohkWIHow==\r\n-----END CERTIFICATE-----\r\n",
+                "raw": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tDQpNSUlERWpDQ0FmcWdBd0lCQWdJSkFOZWJLY2hWKzd0Zk1BMEdDU3FHU0liM0RRRUJDd1VBTURjeEN6QUpCZ05WDQpCQVlUQWxWVE1SRXdEd1lEVlFRS0V3aERhWFpwWTJGU2VERVZNQk1HQTFVRUF3d01RMmwyYVdOaFVuaGZUMGxFDQpNQjRYRFRJMU1USXdOakE0TWpBeU1sb1hEVEkzTVRJd05qQTRNakF5TWxvd056RUxNQWtHQTFVRUJoTUNWVk14DQpFVEFQQmdOVkJBb1RDRU5wZG1sallWSjRNUlV3RXdZRFZRUUREQXhEYVhacFkyRlNlRjlQU1VRd2dnRWlNQTBHDQpDU3FHU0liM0RRRUJBUVVBQTRJQkR3QXdnZ0VLQW9JQkFRQ1EyTVJYZmhxWW5jT1ZncUhqdjkvd0RUa1dJalp4DQo0MmJmNFZSbDRybTBKb3NKNytrS3FKRGwrS3YxUHJObm9yeVczOUJjNmdJM0kxQm1IQllwRk4zZDB1NzRkK1ZhDQpKVmhobW5kSk1Cc3JWUkxmejAzQi9SckY0TnJkTnZCTnZ1N1NWbWxVMG9VbTd6cGpEQW9tUit6WVhMQWQ1WGtJDQpuOGVuQlNWc0lKd1VGZDdBNFcrSjg0VTJ1OHBOVk8zaU5zL2ppU3JRRTRrNEtYOTQvSHJQcWdxaTNMWTFib3VPDQpYWU0wTncxRTdaRzZpaFN3NjZGd20xczRhY25mc3IwTG1iOWd2dEZyUnd6MUpGUGdLZE5jRHlJdnRMbGg1L1c1DQpBZHRhYldRTzM3SVZkZW9YWllMV3JDc2VYajZOeHRCNW9MdmUwYW5RL0pCajdBV2VkeVdIK2UzWEFnTUJBQUdqDQpJVEFmTUIwR0ExVWREZ1FXQkJSZjdSdjJmS2dqamMyU0NJbUlyeGNsa1VHTldEQU5CZ2txaGtpRzl3MEJBUXNGDQpBQU9DQVFFQURoOFVVZ0N3YmpRRXdpaDRkVUJ1bHJNQkpXeWhvdldXUlR6RHIwZURpeXlwSEpjRGlaUU9Xc09WDQpWMHVvdU9oZ3pyaitkS0NQVEZsUE56K2ZXNzJ4Q281SWJ3RVFNOFBxWUE5SkRiaGxJZkRhbyt0ZHRiQXBoaFR2DQpCdGl1VTdSSEFvTmU5bEdtVmh2Q0QvNjJnR09HaHVlMUF1UXNNWjlJOU8rVzE2dFk3OUZ5aUdET2lxemM5SzZoDQpqcHFuQStBZXF0NTdqSHh2OGF1WmxFenVpQjdjTDV4QzVqSEhOa0ZJRkRiSWtvc2w4eGlyN2wwWnlLQWV4bHR2DQpBaDhsZEdnalA1RXBDR3VkdWVJbm5aMmc0Y0tGQU03ck42bXlkK1lUeUx4cGdxeElhMUJTYTY2VTNXSFRWT21zDQpFSXJhSENEQURNb0V4MkxFaUdQeEtib2hrV0lIb3c9PQ0KLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQ0K",
+                "subject": "CN=CivicaRx_OID, O=CivicaRx, C=US",
+                "issuer": "CN=CivicaRx_OID, O=CivicaRx, C=US",
+                "serialNumber": "00d79b29c855fbbb5f",
+                "validFrom": "2025-12-06T08:20:22.000Z",
+                "validTo": "2027-12-06T08:20:22.000Z",
+                "algorithm": "SHA256withRSA",
+                "keySize": 2048
+            },
+            "metadata": {
+                "importedFrom": "file",
+                "tags": [
+                    
+                ],
+                "importedAt": "2025-12-17T08:50:02.324Z",
+                "importedBy": "admin@infinitybeyonds.com",
+                "notes": ""
+            },
+            "usage": {
+                "encryption": true,
+                "signing": true,
+                "verification": true,
+                "decryption": true
+            },
+            "error": {
+                "latest": {
+                    "retryCount": 1,
+                    "isPersistent": false
+                },
+                "history": [
+                    
+                ]
+            },
+            "isActive": true,
+            "isExpired": false,
+            "partnerId": {
+                "name": "CivicaRx",
+                "as2Id": "CivicaRx_OID",
+                "x509Alias": "civicarx",
+                "email": "as2msgs@civicarx.com",
+                "id": "69426eacc7df1d8bc7edf1b4"
+            },
+            "alias": "civicarx",
+            "createdBy": "admin@infinitybeyonds.com",
+            "updatedBy": "admin@infinitybeyonds.com",
+            "createdAt": "2025-12-17T08:50:02.327Z",
+            "updatedAt": "2025-12-17T08:50:02.327Z",
+            "id": "69426ebac7df1d8bc7edf1b9"
+        },
+        {
+            "certificate": {
+                "format": "X.509",
+                "type": "public",
+                "data": "-----BEGIN CERTIFICATE-----\r\nMIIDYzCCAkugAwIBAgIEcp5g7zANBgkqhkiG9w0BAQsFADBiMQswCQYDVQQGEwJV\r\nUzEOMAwGA1UECBMFU3RhdGUxDTALBgNVBAcTBENpdHkxDTALBgNVBAoTBEFjbWUx\r\nDDAKBgNVBAsTA0FTMjEXMBUGA1UEAxMOQWNtZVJldGFpbFRlc3QwHhcNMjUxMjA1\r\nMTA0OTU1WhcNMzUxMjAzMTA0OTU1WjBiMQswCQYDVQQGEwJVUzEOMAwGA1UECBMF\r\nU3RhdGUxDTALBgNVBAcTBENpdHkxDTALBgNVBAoTBEFjbWUxDDAKBgNVBAsTA0FT\r\nMjEXMBUGA1UEAxMOQWNtZVJldGFpbFRlc3QwggEiMA0GCSqGSIb3DQEBAQUAA4IB\r\nDwAwggEKAoIBAQCLF8+QFav3xQvSgXLB3yW6GyuMUg0AdhTsIZeG6PI5ReO+VYeD\r\nCy+8n3tvHuZBm9FAwCkpsYJ10wdhgDJIIqu4OZY9TtPm9SenDh8KyA7dtBUgQHpd\r\nNKAM27ingg22oKjKnvoNoC6qMwrD5qjNi5xGv4jrDD0DQHeXHJ9J2idnRPwUR92j\r\n/yr+DrTwXGgumPQ3V+/L+z6d+EOk2taHgRfq5g+nrVR1WJIZY0dKtNTdP1dSi1Vh\r\nBnfzGIRrs5SWSrkVfl0rgK/4B/+RZ2tbKcZffEw04oNE6LFpfPX1Zfyaponck3QM\r\nfNdXYDktPPGbIwEk5q7MTbocztz3UR0HlMs7AgMBAAGjITAfMB0GA1UdDgQWBBSi\r\naxz5few7g9dJKbn5bY8i4ikqxTANBgkqhkiG9w0BAQsFAAOCAQEAiUFaiDqCnRIL\r\nEGrD4yArY2TqPiGnBd7iCx7b6WQvkxsWgopXkHun5GpOKHnpr2SSD8MPBadISixq\r\nQ/ox0s2zIp/67moyhpMFN18kfDTHrr6YSWju425vhu2CKgAkgkNaZPHDPWetQjei\r\nPrzk/qq8eUV2eL3/1E9QpXr446yJnS7XhAmIVvX2dOltLjD4uFaL+YKRCuc/ZJnN\r\nlAcgakKH1Wa5oBL89+a0BDl5m550o8Vdry3M3xD9wQYcnomQGqSm1rMLSFuJOIYF\r\nt8GmpG1ualWQ5FaF/AaX0UB9LrTX3Tm33IbI9EkPX0Jfs8L10KG/AT6sWEEwTymY\r\nvpWWKabhMQ==\r\n-----END CERTIFICATE-----\r\n",
+                "raw": "MIIDYzCCAkugAwIBAgIEcp5g7zANBgkqhkiG9w0BAQsFADBiMQswCQYDVQQGEwJVUzEOMAwGA1UECBMFU3RhdGUxDTALBgNVBAcTBENpdHkxDTALBgNVBAoTBEFjbWUxDDAKBgNVBAsTA0FTMjEXMBUGA1UEAxMOQWNtZVJldGFpbFRlc3QwHhcNMjUxMjA1MTA0OTU1WhcNMzUxMjAzMTA0OTU1WjBiMQswCQYDVQQGEwJVUzEOMAwGA1UECBMFU3RhdGUxDTALBgNVBAcTBENpdHkxDTALBgNVBAoTBEFjbWUxDDAKBgNVBAsTA0FTMjEXMBUGA1UEAxMOQWNtZVJldGFpbFRlc3QwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCLF8+QFav3xQvSgXLB3yW6GyuMUg0AdhTsIZeG6PI5ReO+VYeDCy+8n3tvHuZBm9FAwCkpsYJ10wdhgDJIIqu4OZY9TtPm9SenDh8KyA7dtBUgQHpdNKAM27ingg22oKjKnvoNoC6qMwrD5qjNi5xGv4jrDD0DQHeXHJ9J2idnRPwUR92j/yr+DrTwXGgumPQ3V+/L+z6d+EOk2taHgRfq5g+nrVR1WJIZY0dKtNTdP1dSi1VhBnfzGIRrs5SWSrkVfl0rgK/4B/+RZ2tbKcZffEw04oNE6LFpfPX1Zfyaponck3QMfNdXYDktPPGbIwEk5q7MTbocztz3UR0HlMs7AgMBAAGjITAfMB0GA1UdDgQWBBSiaxz5few7g9dJKbn5bY8i4ikqxTANBgkqhkiG9w0BAQsFAAOCAQEAiUFaiDqCnRILEGrD4yArY2TqPiGnBd7iCx7b6WQvkxsWgopXkHun5GpOKHnpr2SSD8MPBadISixqQ/ox0s2zIp/67moyhpMFN18kfDTHrr6YSWju425vhu2CKgAkgkNaZPHDPWetQjeiPrzk/qq8eUV2eL3/1E9QpXr446yJnS7XhAmIVvX2dOltLjD4uFaL+YKRCuc/ZJnNlAcgakKH1Wa5oBL89+a0BDl5m550o8Vdry3M3xD9wQYcnomQGqSm1rMLSFuJOIYFt8GmpG1ualWQ5FaF/AaX0UB9LrTX3Tm33IbI9EkPX0Jfs8L10KG/AT6sWEEwTymYvpWWKabhMQ==",
+                "subject": "CN=AcmeRetailTest, OU=AS2, O=Acme, L=City, ST=State, C=US",
+                "issuer": "CN=AcmeRetailTest, OU=AS2, O=Acme, L=City, ST=State, C=US",
+                "serialNumber": "729e60ef",
+                "validFrom": "2025-12-05T10:49:55.000Z",
+                "validTo": "2035-12-03T10:49:55.000Z",
+                "algorithm": "SHA256withRSA",
+                "keySize": 2048
+            },
+            "metadata": {
+                "importedFrom": "file",
+                "tags": [
+                    
+                ],
+                "importedAt": "2025-12-17T07:40:36.948Z",
+                "importedBy": "admin@infinitybeyonds.com",
+                "notes": ""
+            },
+            "usage": {
+                "encryption": true,
+                "signing": true,
+                "verification": true,
+                "decryption": true
+            },
+            "error": {
+                "latest": {
+                    "retryCount": 1,
+                    "isPersistent": false
+                },
+                "history": [
+                    
+                ]
+            },
+            "isActive": true,
+            "isExpired": false,
+            "partnerId": {
+                "name": "AcmeRetailTest",
+                "as2Id": "ACME_RETAIL_TEST",
+                "x509Alias": "acme_retail_test",
+                "email": "di@acmeretail-test.com",
+                "id": "69425e4fc7df1d8bc7edef9b"
+            },
+            "alias": "acme_retail_test",
+            "createdBy": "admin@infinitybeyonds.com",
+            "updatedBy": "admin@infinitybeyonds.com",
+            "createdAt": "2025-12-17T07:40:36.951Z",
+            "updatedAt": "2025-12-17T07:40:36.951Z",
+            "id": "69425e74c7df1d8bc7edefa0"
+        },
+        {
+            "certificate": {
+                "format": "X.509",
+                "type": "public",
+                "data": "Bag Attributes\n    friendlyName: ventraflow\n    localKeyID: 54 69 6D 65 20 31 37 36 33 37 31 39 31 32 36 32 33 32 \nsubject=C=IN, ST=DL, L=Delhi, O=DummyCompany1, OU=IT, CN=dummy.as2.test1\nissuer=C=IN, ST=DL, L=Delhi, O=DummyCompany1, OU=IT, CN=dummy.as2.test1\n-----BEGIN CERTIFICATE-----\nMIIDcjCCAlqgAwIBAgIJAOz1p4WsfdyaMA0GCSqGSIb3DQEBCwUAMGcxCzAJBgNV\nBAYTAklOMQswCQYDVQQIEwJETDEOMAwGA1UEBxMFRGVsaGkxFTATBgNVBAoTDER1\nbW15Q29tcGFueTELMAkGA1UECxMCSVQxFzAVBgNVBAMTDmR1bW15LmFzMi50ZXN0\nMB4XDTI1MTEyMTA5NTg0NloXDTI3MTEyMTA5NTg0NlowZzELMAkGA1UEBhMCSU4x\nCzAJBgNVBAgTAkRMMQ4wDAYDVQQHEwVEZWxoaTEVMBMGA1UEChMMRHVtbXlDb21w\nYW55MQswCQYDVQQLEwJJVDEXMBUGA1UEAxMOZHVtbXkuYXMyLnRlc3QwggEiMA0G\nCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCv35e3KSszztQbcZje+7aIaq+Qon6R\n7YScKAoLeKpj45Y38T6o0iy9iaW0ZI5Uc3NYeyMQFoSULzGKku1gKVYO0n8sfqRv\nrFblujx6OcijuzLazBDeW/4l864SOA27XgClu4RdIcqxvAgVlHR1OnSDLaxBZxqo\ng0QH5FhqMYidlONkcyJes6jRTnP8206rPLyR6pd2ASSooi6h9ZTOrzddOp3iLo6h\nCMhZ2eOqgh1hyR2BHnaRgtaUpEQfVti+W2qAM8nTDs/72P3sriRjQorL6GKJwO+6\nZ2JmVdqmBS6ekDLmVMaFsDlzwRJgbhNJcM1CPyxyT+uXpEN6Yx6DaV4hAgMBAAGj\nITAfMB0GA1UdDgQWBBTMhK5cyi/abNbDFQpUSVxkqB1yzTANBgkqhkiG9w0BAQsF\nAAOCAQEAof1wcl4SRzTSvwffgzZNuvmDPCD7NG1nV41lc7UNdOcULX+33CSAeFrQ\n1vAe00bVcBWvHR+AZoyCZhgFh+HCdYjxtMoqIVm7sgfzSUYaDQfX8FlY2llxCVWS\nBqah19vDdav5p3unqJdJRaduXZ/ZgNjn9cGAe8oMxnGK4LnvFP3CTjtLBxnqDDcf\nnvR60xfMnCa6hMNeZjbSmHqz0ZffmbhkwVbntCYgE8BC4MhuG/7nj029Q5pNZOBm\nHlxFaqKPatCqZRLnV9+bU7vDLgDCJMMByxsJK4uhm5kP/uNo5PKaVloax3DezdHm\nM8WJSmyGWY25GP46uCMVW6NEuruuwg==\n-----END CERTIFICATE-----\n",
+                "raw": "QmFnIEF0dHJpYnV0ZXMKICAgIGZyaWVuZGx5TmFtZTogdmVudHJhZmxvdwogICAgbG9jYWxLZXlJRDogNTQgNjkgNkQgNjUgMjAgMzEgMzcgMzYgMzMgMzcgMzEgMzkgMzEgMzIgMzYgMzIgMzMgMzIgCnN1YmplY3Q9Qz1JTiwgU1Q9REwsIEw9RGVsaGksIE89RHVtbXlDb21wYW55MSwgT1U9SVQsIENOPWR1bW15LmFzMi50ZXN0MQppc3N1ZXI9Qz1JTiwgU1Q9REwsIEw9RGVsaGksIE89RHVtbXlDb21wYW55MSwgT1U9SVQsIENOPWR1bW15LmFzMi50ZXN0MQotLS0tLUJFR0lOIENFUlRJRklDQVRFLS0tLS0KTUlJRGNqQ0NBbHFnQXdJQkFnSUpBT3oxcDRXc2ZkeWFNQTBHQ1NxR1NJYjNEUUVCQ3dVQU1HY3hDekFKQmdOVgpCQVlUQWtsT01Rc3dDUVlEVlFRSUV3SkVUREVPTUF3R0ExVUVCeE1GUkdWc2FHa3hGVEFUQmdOVkJBb1RERVIxCmJXMTVRMjl0Y0dGdWVURUxNQWtHQTFVRUN4TUNTVlF4RnpBVkJnTlZCQU1URG1SMWJXMTVMbUZ6TWk1MFpYTjAKTUI0WERUSTFNVEV5TVRBNU5UZzBObG9YRFRJM01URXlNVEE1TlRnME5sb3daekVMTUFrR0ExVUVCaE1DU1U0eApDekFKQmdOVkJBZ1RBa1JNTVE0d0RBWURWUVFIRXdWRVpXeG9hVEVWTUJNR0ExVUVDaE1NUkhWdGJYbERiMjF3CllXNTVNUXN3Q1FZRFZRUUxFd0pKVkRFWE1CVUdBMVVFQXhNT1pIVnRiWGt1WVhNeUxuUmxjM1F3Z2dFaU1BMEcKQ1NxR1NJYjNEUUVCQVFVQUE0SUJEd0F3Z2dFS0FvSUJBUUN2MzVlM0tTc3p6dFFiY1pqZSs3YUlhcStRb242Ugo3WVNjS0FvTGVLcGo0NVkzOFQ2bzBpeTlpYVcwWkk1VWMzTllleU1RRm9TVUx6R0trdTFnS1ZZTzBuOHNmcVJ2CnJGYmx1ang2T2NpanV6TGF6QkRlVy80bDg2NFNPQTI3WGdDbHU0UmRJY3F4dkFnVmxIUjFPblNETGF4Qlp4cW8KZzBRSDVGaHFNWWlkbE9Oa2N5SmVzNmpSVG5QODIwNnJQTHlSNnBkMkFTU29vaTZoOVpUT3J6ZGRPcDNpTG82aApDTWhaMmVPcWdoMWh5UjJCSG5hUmd0YVVwRVFmVnRpK1cycUFNOG5URHMvNzJQM3NyaVJqUW9yTDZHS0p3Tys2CloySm1WZHFtQlM2ZWtETG1WTWFGc0RsendSSmdiaE5KY00xQ1B5eHlUK3VYcEVONll4NkRhVjRoQWdNQkFBR2oKSVRBZk1CMEdBMVVkRGdRV0JCVE1oSzVjeWkvYWJOYkRGUXBVU1Z4a3FCMXl6VEFOQmdrcWhraUc5dzBCQVFzRgpBQU9DQVFFQW9mMXdjbDRTUnpUU3Z3ZmZnelpOdXZtRFBDRDdORzFuVjQxbGM3VU5kT2NVTFgrMzNDU0FlRnJRCjF2QWUwMGJWY0JXdkhSK0Fab3lDWmhnRmgrSENkWWp4dE1vcUlWbTdzZ2Z6U1VZYURRZlg4RmxZMmxseENWV1MKQnFhaDE5dkRkYXY1cDN1bnFKZEpSYWR1WFovWmdOam45Y0dBZThvTXhuR0s0TG52RlAzQ1RqdExCeG5xRERjZgpudlI2MHhmTW5DYTZoTU5lWmpiU21IcXowWmZmbWJoa3dWYm50Q1lnRThCQzRNaHVHLzduajAyOVE1cE5aT0JtCkhseEZhcUtQYXRDcVpSTG5WOStiVTd2RExnRENKTU1CeXhzSks0dWhtNWtQL3VObzVQS2FWbG9heDNEZXpkSG0KTThXSlNteUdXWTI1R1A0NnVDTVZXNk5FdXJ1dXdnPT0KLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQo=",
+                "subject": "CN=dummy.as2.test, OU=IT, O=DummyCompany, L=Delhi, ST=DL, C=IN",
+                "issuer": "CN=dummy.as2.test, OU=IT, O=DummyCompany, L=Delhi, ST=DL, C=IN",
+                "serialNumber": "00ecf5a785ac7ddc9a",
+                "validFrom": "2025-11-21T09:58:46.000Z",
+                "validTo": "2027-11-21T09:58:46.000Z",
+                "algorithm": "SHA256withRSA",
+                "keySize": 2048
+            },
+            "metadata": {
+                "importedFrom": "file",
+                "tags": [
+                    
+                ],
+                "importedAt": "2025-12-09T07:33:56.972Z",
+                "importedBy": "admin@infinitybeyonds.com",
+                "notes": ""
+            },
+            "usage": {
+                "encryption": true,
+                "signing": true,
+                "verification": true,
+                "decryption": true
+            },
+            "error": {
+                "latest": {
+                    "retryCount": 1,
+                    "isPersistent": false,
+                    "step": "as2_sync",
+                    "message": "AS2 certificate as2-certificate-import error: Request failed with status code 500",
+                    "stack": "Error: AS2 certificate as2-certificate-import error: Request failed with status code 500\n    at pushCertificateToAs2 (/home/ubuntu/vf-backend/src/services/as2PartnerSync.service.js:189:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async syncCertificateToAs2 (/home/ubuntu/vf-backend/src/services/certificate.service.js:22:5)\n    at async Object.createCertificateFromFile (/home/ubuntu/vf-backend/src/services/certificate.service.js:536:3)\n    at async /home/ubuntu/vf-backend/src/controllers/certificate.controller.js:43:23",
+                    "time": "2025-12-09T07:33:57.027Z",
+                    "attemptNumber": null
+                },
+                "history": [
+                    {
+                        "retryCount": 1,
+                        "isPersistent": false,
+                        "_id": "6937d0e510a267940c521ed5",
+                        "step": "as2_sync",
+                        "message": "AS2 certificate as2-certificate-import error: Request failed with status code 500",
+                        "stack": "Error: AS2 certificate as2-certificate-import error: Request failed with status code 500\n    at pushCertificateToAs2 (/home/ubuntu/vf-backend/src/services/as2PartnerSync.service.js:189:11)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)\n    at async syncCertificateToAs2 (/home/ubuntu/vf-backend/src/services/certificate.service.js:22:5)\n    at async Object.createCertificateFromFile (/home/ubuntu/vf-backend/src/services/certificate.service.js:536:3)\n    at async /home/ubuntu/vf-backend/src/controllers/certificate.controller.js:43:23",
+                        "time": "2025-12-09T07:33:57.027Z",
+                        "attemptNumber": null
+                    }
+                ]
+            },
+            "isActive": true,
+            "isExpired": false,
+            "partnerId": {
+                "name": "VentraFlowTest",
+                "as2Id": "VentraFlowTest_ID",
+                "x509Alias": "ventraflow",
+                "email": "as2msgs@ventraflow.com",
+                "id": "6925892cac5d616ea87f304f"
+            },
+            "alias": "ventraflow",
+            "createdBy": "admin@infinitybeyonds.com",
+            "updatedBy": "admin@infinitybeyonds.com",
+            "createdAt": "2025-12-09T07:33:56.976Z",
+            "updatedAt": "2025-12-09T07:33:57.030Z",
+            "id": "6937d0e410a267940c521ed1"
+        },
+        {
+            "certificate": {
+                "format": "X.509",
+                "type": "public",
+                "data": "-----BEGIN CERTIFICATE-----\r\nMIIHDDCCBfSgAwIBAgIQDDJSXuj1D68qFJ6RDX9a3zANBgkqhkiG9w0BAQsFADCB\r\nlTELMAkGA1UEBhMCR0IxGzAZBgNVBAgTEkdyZWF0ZXIgTWFuY2hlc3RlcjEQMA4G\r\nA1UEBxMHU2FsZm9yZDEYMBYGA1UEChMPU2VjdGlnbyBMaW1pdGVkMT0wOwYDVQQD\r\nEzRTZWN0aWdvIFJTQSBPcmdhbml6YXRpb24gVmFsaWRhdGlvbiBTZWN1cmUgU2Vy\r\ndmVyIENBMB4XDTI1MDExNzAwMDAwMFoXDTI2MDExNzIzNTk1OVowZDELMAkGA1UE\r\nBhMCVVMxFTATBgNVBAgTDFBlbm5zeWx2YW5pYTEWMBQGA1UEChMNQ2VuY29yYSwg\r\nSW5jLjEmMCQGA1UEAxMdZWRpdGVzdC5hbWVyaXNvdXJjZWJlcmdlbi5jb20wggEi\r\nMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCry7tJ+Dz+1OB5h07Ca9O7FHQK\r\n0wF04T5D5bgYOWCcH+U4rnj47Ye4BtX0yb6gAVeHksH/T31ce3px/bwQ9Gq5FmwY\r\n4QYO2NLoA1fPDB/jr3bEayBY0gZ/MmbBdD5nvJK+NBWAINDF4luVZJalusD/5pty\r\nbs3HA16JT9RUgWpp8lLzxZWdR010O9gv0jeM97MGn2EYyVviqewJA+ks9P/lN4cz\r\nCBWTxe5+HyoSc3MDaHFhAP18YTjeJ/W/tPz16ck5FgG1thFFNgc1FiZCfmo5OEZ/\r\nD6Ira1m+gxL8GI63ZyyiA2lCwr/NvQQVOkK6bebLpvE/Fj1Klr7/xVSJNU1FAgMB\r\nAAGjggOGMIIDgjAfBgNVHSMEGDAWgBQX2dYlJ2f5McJJQ9kwNkSMbKlP6zAdBgNV\r\nHQ4EFgQU/diH7WourtrFqYpAE3aYGMFoyOswDgYDVR0PAQH/BAQDAgWgMAwGA1Ud\r\nEwEB/wQCMAAwHQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMEoGA1UdIARD\r\nMEEwNQYMKwYBBAGyMQECAQMEMCUwIwYIKwYBBQUHAgEWF2h0dHBzOi8vc2VjdGln\r\nby5jb20vQ1BTMAgGBmeBDAECAjBaBgNVHR8EUzBRME+gTaBLhklodHRwOi8vY3Js\r\nLnNlY3RpZ28uY29tL1NlY3RpZ29SU0FPcmdhbml6YXRpb25WYWxpZGF0aW9uU2Vj\r\ndXJlU2VydmVyQ0EuY3JsMIGKBggrBgEFBQcBAQR+MHwwVQYIKwYBBQUHMAKGSWh0\r\ndHA6Ly9jcnQuc2VjdGlnby5jb20vU2VjdGlnb1JTQU9yZ2FuaXphdGlvblZhbGlk\r\nYXRpb25TZWN1cmVTZXJ2ZXJDQS5jcnQwIwYIKwYBBQUHMAGGF2h0dHA6Ly9vY3Nw\r\nLnNlY3RpZ28uY29tMEsGA1UdEQREMEKCHWVkaXRlc3QuYW1lcmlzb3VyY2ViZXJn\r\nZW4uY29tgiF3d3cuZWRpdGVzdC5hbWVyaXNvdXJjZWJlcmdlbi5jb20wggF/Bgor\r\nBgEEAdZ5AgQCBIIBbwSCAWsBaQB2AJaXZL9VWJet90OHaDcIQnfp8DrV9qTzNm5G\r\npD8PyqnGAAABlHWQeMcAAAQDAEcwRQIhALIR95dpnw7a3+tGZovBBWSmKEyUF1iN\r\nY2hG9/HgGftCAiAupoKnI++cj5Dje+bhBpYDRMX9YTLtPLwpgLcsTBViUgB2ABmG\r\n1Mcoqm/+ugNveCpNAZGqzi1yMQ+uzl1wQS0lTMfUAAABlHWQeF4AAAQDAEcwRQIh\r\nAJN9K0l5nJ5oWzPV3hR92xqGqeK76WytLuK3SjJ0C7KKAiASzxwewzbp9KtcLolu\r\nzk3Rr6gfV7PKCilrC98heP52XgB3AMs49xWJfIShRF9bwd37yW7ymlnNRwppBYWw\r\nyxTDFFjnAAABlHWQeIsAAAQDAEgwRgIhAOgSj0Bo1U+DEcnEoS/6/odVMTe/66m6\r\nTHnG0f3lCe47AiEApJbLY2O/E0fNI/qJVahEZGsdKRnv0fIMjsDCY5e03rMwDQYJ\r\nKoZIhvcNAQELBQADggEBAB7+HR+35SnNmYt95PwyE3hO3v2T2/lizhiIZMuqBRgB\r\ne4OE2LlgP7JWUDeJTn54slXvNhJ81+sll21APkkHHZu7xKCq8MgvcfPUqBng0Vo7\r\n5HPVrz2QOtKwhUKVat8+15NXD2hdXfas88PMrzWUckqEyUFUGz2s4wUWcJ7hUGYJ\r\nIj7hIjkRWnKfloyfRkYd5jVJ1NdMVTz07cBm+Qg/OWk5223RB0gHlNNMsvj72nHa\r\nnEUqfXCYapSDmlwXSOkgV9MLz7p0WN+/WwHfFvADVjln6trlwNrFwPL840yIXTlG\r\nqwSho2Pg4OzyEKoAA8cZ/0C6ZyqpAw8F0SF+2FsR2a8=\r\n-----END CERTIFICATE-----\r\n",
+                "raw": "LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tDQpNSUlIRERDQ0JmU2dBd0lCQWdJUURESlNYdWoxRDY4cUZKNlJEWDlhM3pBTkJna3Foa2lHOXcwQkFRc0ZBRENCDQpsVEVMTUFrR0ExVUVCaE1DUjBJeEd6QVpCZ05WQkFnVEVrZHlaV0YwWlhJZ1RXRnVZMmhsYzNSbGNqRVFNQTRHDQpBMVVFQnhNSFUyRnNabTl5WkRFWU1CWUdBMVVFQ2hNUFUyVmpkR2xuYnlCTWFXMXBkR1ZrTVQwd093WURWUVFEDQpFelJUWldOMGFXZHZJRkpUUVNCUGNtZGhibWw2WVhScGIyNGdWbUZzYVdSaGRHbHZiaUJUWldOMWNtVWdVMlZ5DQpkbVZ5SUVOQk1CNFhEVEkxTURFeE56QXdNREF3TUZvWERUSTJNREV4TnpJek5UazFPVm93WkRFTE1Ba0dBMVVFDQpCaE1DVlZNeEZUQVRCZ05WQkFnVERGQmxibTV6ZVd4MllXNXBZVEVXTUJRR0ExVUVDaE1OUTJWdVkyOXlZU3dnDQpTVzVqTGpFbU1DUUdBMVVFQXhNZFpXUnBkR1Z6ZEM1aGJXVnlhWE52ZFhKalpXSmxjbWRsYmk1amIyMHdnZ0VpDQpNQTBHQ1NxR1NJYjNEUUVCQVFVQUE0SUJEd0F3Z2dFS0FvSUJBUUNyeTd0SitEeisxT0I1aDA3Q2E5TzdGSFFLDQowd0YwNFQ1RDViZ1lPV0NjSCtVNHJuajQ3WWU0QnRYMHliNmdBVmVIa3NIL1QzMWNlM3B4L2J3UTlHcTVGbXdZDQo0UVlPMk5Mb0ExZlBEQi9qcjNiRWF5QlkwZ1ovTW1iQmRENW52SksrTkJXQUlOREY0bHVWWkphbHVzRC81cHR5DQpiczNIQTE2SlQ5UlVnV3BwOGxMenhaV2RSMDEwTzlndjBqZU05N01HbjJFWXlWdmlxZXdKQStrczlQL2xONGN6DQpDQldUeGU1K0h5b1NjM01EYUhGaEFQMThZVGplSi9XL3RQejE2Y2s1RmdHMXRoRkZOZ2MxRmlaQ2ZtbzVPRVovDQpENklyYTFtK2d4TDhHSTYzWnl5aUEybEN3ci9OdlFRVk9rSzZiZWJMcHZFL0ZqMUtscjcveFZTSk5VMUZBZ01CDQpBQUdqZ2dPR01JSURnakFmQmdOVkhTTUVHREFXZ0JRWDJkWWxKMmY1TWNKSlE5a3dOa1NNYktsUDZ6QWRCZ05WDQpIUTRFRmdRVS9kaUg3V291cnRyRnFZcEFFM2FZR01Gb3lPc3dEZ1lEVlIwUEFRSC9CQVFEQWdXZ01Bd0dBMVVkDQpFd0VCL3dRQ01BQXdIUVlEVlIwbEJCWXdGQVlJS3dZQkJRVUhBd0VHQ0NzR0FRVUZCd01DTUVvR0ExVWRJQVJEDQpNRUV3TlFZTUt3WUJCQUd5TVFFQ0FRTUVNQ1V3SXdZSUt3WUJCUVVIQWdFV0YyaDBkSEJ6T2k4dmMyVmpkR2xuDQpieTVqYjIwdlExQlRNQWdHQm1lQkRBRUNBakJhQmdOVkhSOEVVekJSTUUrZ1RhQkxoa2xvZEhSd09pOHZZM0pzDQpMbk5sWTNScFoyOHVZMjl0TDFObFkzUnBaMjlTVTBGUGNtZGhibWw2WVhScGIyNVdZV3hwWkdGMGFXOXVVMlZqDQpkWEpsVTJWeWRtVnlRMEV1WTNKc01JR0tCZ2dyQmdFRkJRY0JBUVIrTUh3d1ZRWUlLd1lCQlFVSE1BS0dTV2gwDQpkSEE2THk5amNuUXVjMlZqZEdsbmJ5NWpiMjB2VTJWamRHbG5iMUpUUVU5eVoyRnVhWHBoZEdsdmJsWmhiR2xrDQpZWFJwYjI1VFpXTjFjbVZUWlhKMlpYSkRRUzVqY25Rd0l3WUlLd1lCQlFVSE1BR0dGMmgwZEhBNkx5OXZZM053DQpMbk5sWTNScFoyOHVZMjl0TUVzR0ExVWRFUVJFTUVLQ0hXVmthWFJsYzNRdVlXMWxjbWx6YjNWeVkyVmlaWEpuDQpaVzR1WTI5dGdpRjNkM2N1WldScGRHVnpkQzVoYldWeWFYTnZkWEpqWldKbGNtZGxiaTVqYjIwd2dnRi9CZ29yDQpCZ0VFQWRaNUFnUUNCSUlCYndTQ0FXc0JhUUIyQUphWFpMOVZXSmV0OTBPSGFEY0lRbmZwOERyVjlxVHpObTVHDQpwRDhQeXFuR0FBQUJsSFdRZU1jQUFBUURBRWN3UlFJaEFMSVI5NWRwbnc3YTMrdEdab3ZCQldTbUtFeVVGMWlODQpZMmhHOS9IZ0dmdENBaUF1cG9LbkkrK2NqNURqZStiaEJwWURSTVg5WVRMdFBMd3BnTGNzVEJWaVVnQjJBQm1HDQoxTWNvcW0vK3VnTnZlQ3BOQVpHcXppMXlNUSt1emwxd1FTMGxUTWZVQUFBQmxIV1FlRjRBQUFRREFFY3dSUUloDQpBSk45SzBsNW5KNW9XelBWM2hSOTJ4cUdxZUs3Nld5dEx1SzNTakowQzdLS0FpQVN6eHdld3picDlLdGNMb2x1DQp6azNScjZnZlY3UEtDaWxyQzk4aGVQNTJYZ0IzQU1zNDl4V0pmSVNoUkY5YndkMzd5Vzd5bWxuTlJ3cHBCWVd3DQp5eFRERkZqbkFBQUJsSFdRZUlzQUFBUURBRWd3UmdJaEFPZ1NqMEJvMVUrREVjbkVvUy82L29kVk1UZS82Nm02DQpUSG5HMGYzbENlNDdBaUVBcEpiTFkyTy9FMGZOSS9xSlZhaEVaR3NkS1JudjBmSU1qc0RDWTVlMDNyTXdEUVlKDQpLb1pJaHZjTkFRRUxCUUFEZ2dFQkFCNytIUiszNVNuTm1ZdDk1UHd5RTNoTzN2MlQyL2xpemhpSVpNdXFCUmdCDQplNE9FMkxsZ1A3SldVRGVKVG41NHNsWHZOaEo4MStzbGwyMUFQa2tISFp1N3hLQ3E4TWd2Y2ZQVXFCbmcwVm83DQo1SFBWcnoyUU90S3doVUtWYXQ4KzE1TlhEMmhkWGZhczg4UE1yeldVY2txRXlVRlVHejJzNHdVV2NKN2hVR1lKDQpJajdoSWprUlduS2Zsb3lmUmtZZDVqVkoxTmRNVlR6MDdjQm0rUWcvT1drNTIyM1JCMGdIbE5OTXN2ajcybkhhDQpuRVVxZlhDWWFwU0RtbHdYU09rZ1Y5TUx6N3AwV04rL1d3SGZGdkFEVmpsbjZ0cmx3TnJGd1BMODQweUlYVGxHDQpxd1NobzJQZzRPenlFS29BQThjWi8wQzZaeXFwQXc4RjBTRisyRnNSMmE4PQ0KLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQ0K",
+                "subject": "CN=editest.amerisourcebergen.com, O=Cencora, Inc., ST=Pennsylvania, C=US",
+                "issuer": "CN=Sectigo RSA Organization Validation Secure Server CA, O=Sectigo Limited, L=Salford, ST=Greater Manchester, C=GB",
+                "serialNumber": "0c32525ee8f50faf2a149e910d7f5adf",
+                "validFrom": "2025-01-17T00:00:00.000Z",
+                "validTo": "2026-01-17T23:59:59.000Z",
+                "algorithm": "SHA256withRSA",
+                "keySize": 2048
+            },
+            "metadata": {
+                "importedFrom": "file",
+                "tags": [
+                    
+                ],
+                "importedAt": "2025-11-25T10:49:49.429Z",
+                "importedBy": "admin@infinitybeyonds.com",
+                "notes": ""
+            },
+            "usage": {
+                "encryption": true,
+                "signing": true,
+                "verification": true,
+                "decryption": true
+            },
+            "error": {
+                "latest": {
+                    "retryCount": 1,
+                    "isPersistent": false
+                },
+                "history": [
+                    
+                ]
+            },
+            "isActive": true,
+            "isExpired": false,
+            "partnerId": {
+                "name": "AmerisourceBergen",
+                "as2Id": "01006906614CT",
+                "x509Alias": "amerisourcebergen",
+                "email": "as2msgs@amerisourcebergen.com",
+                "id": "6925888eac5d616ea87f303f"
+            },
+            "alias": "amerisourcebergen",
+            "createdBy": "admin@infinitybeyonds.com",
+            "updatedBy": "admin@infinitybeyonds.com",
+            "createdAt": "2025-11-25T10:49:49.430Z",
+            "updatedAt": "2025-11-25T10:49:49.430Z",
+            "id": "692589cdac5d616ea87f3060"
+        }
+    ],
+    "page": 1,
+    "limit": 10,
+    "totalPages": 1,
+    "totalResults": 10,
+    "descriptions": {
+        "alias": "Certificate alias used in keystore.",
+        "certificate.data": "Base64-encoded certificate data (DER format).",
+        "certificate.raw": "Original uploaded certificate bytes encoded as Base64.",
+        "certificate.format": "Certificate format (X.509).",
+        "certificate.type": "Certificate type (public or private).",
+        "certificate.subject": "Certificate subject Distinguished Name.",
+        "certificate.issuer": "Certificate issuer Distinguished Name.",
+        "certificate.serialNumber": "Certificate serial number (hex).",
+        "certificate.validFrom": "Certificate valid from date.",
+        "certificate.validTo": "Certificate valid to date.",
+        "certificate.algorithm": "Signature algorithm (e.g., SHA256withRSA).",
+        "certificate.keySize": "Key size in bits (e.g., 2048, 4096).",
+        "metadata.importedFrom": "Source of import (api, keystore, file).",
+        "metadata.importedAt": "Import timestamp.",
+        "metadata.importedBy": "User who imported the certificate.",
+        "metadata.notes": "Optional notes about the certificate.",
+        "metadata.tags": "Optional tags for categorization.",
+        "usage.encryption": "Can be used for encryption.",
+        "usage.signing": "Can be used for signing.",
+        "usage.verification": "Can be used for verification.",
+        "usage.decryption": "Can be used for decryption.",
+        "isActive": "Whether certificate is active.",
+        "isExpired": "Whether certificate is expired."
+    }
+}

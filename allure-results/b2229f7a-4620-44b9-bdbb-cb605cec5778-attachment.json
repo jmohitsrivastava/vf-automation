@@ -1,0 +1,125 @@
+{
+    "partner": {
+        "error": {
+            "latest": {
+                "retryCount": 1,
+                "isPersistent": false
+            },
+            "history": [
+                
+            ]
+        },
+        "certificate_signin": {
+            "isActive": false,
+            "isExpired": false,
+            "alias": "multicertpartner-sign",
+            "id": "695e653b33ba82ed0dc5fea0"
+        },
+        "certificate_encrytion": {
+            "isActive": false,
+            "isExpired": false,
+            "alias": "multicertpartner-encrypt",
+            "id": "695e653c33ba82ed0dc5fea9"
+        },
+        "certificateId": null,
+        "partnershipId": {
+            "inbound": [
+                {
+                    "status": "active",
+                    "name": "MultiCertPartner-to-VentraFlowTest",
+                    "sender": {
+                        "partnerId": "695e649f33ba82ed0dc5fe9b",
+                        "partnerName": "MultiCertPartner",
+                        "as2Id": "MultiCertPartner_OID",
+                        "x509AliasSigning": "multicertpartner-sign",
+                        "x509AliasEncryption": "multicertpartner-encrypt"
+                    },
+                    "receiver": {
+                        "partnerId": "6925892cac5d616ea87f304f",
+                        "partnerName": "VentraFlowTest",
+                        "as2Id": "VentraFlowTest_ID",
+                        "x509Alias": "ventraflow",
+                        "x509AliasFallback": "ventraflow-old"
+                    },
+                    "protocol": "as2",
+                    "as2Url": "https://dev-portal.infinitybeyonds.com/",
+                    "encrypt": "AES256",
+                    "sign": "SHA-256",
+                    "as2MdnOptions": "sync",
+                    "as2ReceiptOption": "urn:as2:receipt-option:always",
+                    "subject": "Test File $attributes.filename$",
+                    "contentTransferEncoding": "binary",
+                    "resendMaxRetries": 0
+                }
+            ],
+            "outbound": [
+                {
+                    "status": "active",
+                    "name": "VentraFlowTest-to-MultiCertPartner",
+                    "sender": {
+                        "partnerId": "6925892cac5d616ea87f304f",
+                        "partnerName": "VentraFlowTest",
+                        "as2Id": "VentraFlowTest_ID",
+                        "x509Alias": "ventraflow",
+                        "x509AliasFallback": "ventraflow-old"
+                    },
+                    "receiver": {
+                        "partnerId": "695e649f33ba82ed0dc5fe9b",
+                        "partnerName": "MultiCertPartner",
+                        "as2Id": "MultiCertPartner_OID",
+                        "x509AliasSigning": "multicertpartner-sign",
+                        "x509AliasEncryption": "multicertpartner-encrypt"
+                    },
+                    "protocol": "as2",
+                    "as2Url": "https://dev-portal.infinitybeyonds.com/",
+                    "encrypt": "AES256",
+                    "sign": "SHA-256",
+                    "as2MdnOptions": "sync",
+                    "as2ReceiptOption": "urn:as2:receipt-option:always",
+                    "subject": "Test File $attributes.filename$",
+                    "contentTransferEncoding": "binary",
+                    "resendMaxRetries": 0
+                }
+            ],
+            "createdAt": "2026-01-07T13:53:28.485Z",
+            "updatedAt": "2026-01-09T07:02:22.075Z",
+            "id": "695e655833ba82ed0dc5febc"
+        },
+        "myCompany": "VentraFlowTest",
+        "status": "active",
+        "isaIdentifier": [
+            "AMNEALIC"
+        ],
+        "gsIdentifier": [
+            "AMNEALIC"
+        ],
+        "name": "MultiCertPartner",
+        "as2Id": "MultiCertPartner_OID",
+        "email": "as2msgs@multicertpartner.com",
+        "x509AliasSigning": "multicertpartner-sign",
+        "x509AliasEncryption": "multicertpartner-encrypt",
+        "updatedBy": "srivastavam971@gmail.com",
+        "createdBy": "tarun.nohria@cencora.com",
+        "outboxPath": "/home/ubuntu/vf-as2/data/outbox/MultiCertPartner_OID",
+        "createdAt": "2026-01-07T13:50:23.099Z",
+        "updatedAt": "2026-01-09T07:02:22.064Z",
+        "id": "695e649f33ba82ed0dc5fe9b"
+    },
+    "descriptions": {
+        "name": "Partner identifier",
+        "as2Id": "AS2 protocol identifier used in message headers.",
+        "x509Alias": "Primary certificate alias stored in keystore (deprecated, use x509AliasSigning).",
+        "email": "Notification email address for partner contacts.",
+        "x509AliasFallback": "Optional fallback certificate alias for rotations (deprecated, use x509AliasSigningFallback).",
+        "x509AliasSigning": "Signing certificate alias stored in keystore (for signing outbound messages and decrypting inbound messages).",
+        "x509AliasEncryption": "Encryption certificate alias stored in keystore (for encrypting outbound messages and verifying inbound signatures).",
+        "certificateSigning": "Reference to signing Certificate document.",
+        "certificateEncryption": "Reference to encryption Certificate document.",
+        "myCompany": "Indicates the owning company label stored with the partner.",
+        "status": "Partner status: saved (created), registered (registered with AS2), active (ready for sending/receiving), inactive (suspended/disabled).",
+        "isaQualifier": "ISA qualifier (ISA-05/ISA-07) used in EDI interchange headers (e.g., \"01\" for DUNS, \"ZZ\" for mutually defined).",
+        "isaIdentifier": "Array of ISA identifiers (ISA-06/ISA-08) used in EDI interchange headers to identify the partner. One AS2 ID can have multiple ISA identifiers.",
+        "gsIdentifier": "Array of GS identifiers (GS-02/GS-03) used in EDI functional group headers to identify the partner at application level. One AS2 ID can have multiple GS identifiers.",
+        "outboxPath": "Auto-generated outbox directory path for this partner. Format: {basePath}/outbox/{as2Id}."
+    }
+}

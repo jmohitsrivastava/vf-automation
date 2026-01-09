@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Partner Tests Only Suite">
+
+  <!-- ===================== PARTNER-RELATED TESTS ===================== -->
+  <test name="Partner Tests Suite">
+    <classes>
+      <class name="com.ventraflow.automation.tests.partnertests.CreatePartnerTests"/>
+      <class name="com.ventraflow.automation.tests.partnertests.DeletePartnerTests"/>
+      <class name="com.ventraflow.automation.tests.partnertests.GetAllPartnersTests"/>
+      <class name="com.ventraflow.automation.tests.partnertests.GetPartnerByIdTests"/>
+      <class name="com.ventraflow.automation.tests.partnertests.DeactivatePartnerTests"/>
+      <class name="com.ventraflow.automation.tests.partnertests.ActivatePartnerTests"/>
+    </classes>
+  </test>
+
+</suite>

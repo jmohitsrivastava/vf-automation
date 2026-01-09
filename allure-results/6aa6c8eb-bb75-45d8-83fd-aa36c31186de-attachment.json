@@ -1,0 +1,4 @@
+{
+    "code": 400,
+    "message": "\"\"partnerId\"\" must be a valid mongo id"
+}

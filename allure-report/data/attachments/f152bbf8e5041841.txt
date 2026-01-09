@@ -1,0 +1,3 @@
+Name: DeleteUser-ec463132-7ebe-46f1-a926-2bf3fe9b7dba
+Email: deletedb2aa8f0-b09d-4ea7-8a27-d7e892c95472@example.com
+Role: readOnlyUser

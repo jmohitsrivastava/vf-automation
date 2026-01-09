@@ -1,0 +1,80 @@
+{
+    "certificate": {
+        "certificate": {
+            "format": "X.509",
+            "type": "public",
+            "data": "-----BEGIN CERTIFICATE-----\r\nMIIDcTCCAlmgAwIBAgIIInFBZ0N5XtgwDQYJKoZIhvcNAQEMBQAwZzELMAkGA1UE\r\nBhMCSU4xCzAJBgNVBAgTAktBMRIwEAYDVQQHEwlCYW5nYWxvcmUxFTATBgNVBAoT\r\nDFBhcnRuZXJPcmcwNTEMMAoGA1UECxMDQVMyMRIwEAYDVQQDEwlQYXJ0bmVyMDUw\r\nHhcNMjUxMjEzMDkyOTIxWhcNMjYxMjEzMDkyOTIxWjBnMQswCQYDVQQGEwJJTjEL\r\nMAkGA1UECBMCS0ExEjAQBgNVBAcTCUJhbmdhbG9yZTEVMBMGA1UEChMMUGFydG5l\r\nck9yZzA1MQwwCgYDVQQLEwNBUzIxEjAQBgNVBAMTCVBhcnRuZXIwNTCCASIwDQYJ\r\nKoZIhvcNAQEBBQADggEPADCCAQoCggEBALsPsmuwRB5WWjoRiCGmeODSg8W73QWl\r\ncIN1B1l2293cOVeSUPLDUfm5niJEt8syPSHqgLR2NlROsz9z4JCG1wtOzjX+2iyd\r\nD8xHFRFgwJ6UU92zgPhB4d+/VZ0ek48j60/Phsw1HCIXqpezIprV46o03DeBGvyI\r\n4y/giECDIhgjjIiXLjvEEfIIgUF4gjzZlJIDAyo/wmEgreWnQBX/nbyvDtV1ZfXm\r\nLZD8dlpSTr6Hztne4jSgiUQ4/4yEmsRn9U/fO6mwghSb1WbvlIUQwZ4Ot6b/ZOmu\r\nQa4R/3Oj3JyvWjFFnlUSevEuKlo72wLNUw+1L+fwp4WMl5EASUwkBAUCAwEAAaMh\r\nMB8wHQYDVR0OBBYEFFevsKmCxbzzsaV8bCkouKlCa3ZUMA0GCSqGSIb3DQEBDAUA\r\nA4IBAQAjX+AS5VT+Wqg3dtW6qM9bU11Q7B0zlYZyYSsdoE2iL8bQKRy9n7h84Qm+\r\n0KA6GW6Ofglti4zE/lcMLnmZcjBhsOin9sPUqNxHPkR2FQCDGHDsbb1M1mGBPvK0\r\ndcmdOWoNI8yjwFvOFIVggvbUshZUsCrJAUeMzR89/502Pb2G8wts9nf+bHKyu3AM\r\nKsSPUefJWuPyM45+1CVXF/LcxkCCNh1pctd3WM4Vxce31V6hy7cYzTSxl83a2Vmm\r\n02fjn3HzEMrSkK0WxAN5aJ1Ya/7UYol8wcqV5I5fKg0eqhfZtGy1erA0FWimS/Tj\r\nBz0S1fT3ruHr35E3QnQx58rpVhNP\r\n-----END CERTIFICATE-----\r\n",
+            "raw": "MIIDcTCCAlmgAwIBAgIIInFBZ0N5XtgwDQYJKoZIhvcNAQEMBQAwZzELMAkGA1UEBhMCSU4xCzAJBgNVBAgTAktBMRIwEAYDVQQHEwlCYW5nYWxvcmUxFTATBgNVBAoTDFBhcnRuZXJPcmcwNTEMMAoGA1UECxMDQVMyMRIwEAYDVQQDEwlQYXJ0bmVyMDUwHhcNMjUxMjEzMDkyOTIxWhcNMjYxMjEzMDkyOTIxWjBnMQswCQYDVQQGEwJJTjELMAkGA1UECBMCS0ExEjAQBgNVBAcTCUJhbmdhbG9yZTEVMBMGA1UEChMMUGFydG5lck9yZzA1MQwwCgYDVQQLEwNBUzIxEjAQBgNVBAMTCVBhcnRuZXIwNTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALsPsmuwRB5WWjoRiCGmeODSg8W73QWlcIN1B1l2293cOVeSUPLDUfm5niJEt8syPSHqgLR2NlROsz9z4JCG1wtOzjX+2iydD8xHFRFgwJ6UU92zgPhB4d+/VZ0ek48j60/Phsw1HCIXqpezIprV46o03DeBGvyI4y/giECDIhgjjIiXLjvEEfIIgUF4gjzZlJIDAyo/wmEgreWnQBX/nbyvDtV1ZfXmLZD8dlpSTr6Hztne4jSgiUQ4/4yEmsRn9U/fO6mwghSb1WbvlIUQwZ4Ot6b/ZOmuQa4R/3Oj3JyvWjFFnlUSevEuKlo72wLNUw+1L+fwp4WMl5EASUwkBAUCAwEAAaMhMB8wHQYDVR0OBBYEFFevsKmCxbzzsaV8bCkouKlCa3ZUMA0GCSqGSIb3DQEBDAUAA4IBAQAjX+AS5VT+Wqg3dtW6qM9bU11Q7B0zlYZyYSsdoE2iL8bQKRy9n7h84Qm+0KA6GW6Ofglti4zE/lcMLnmZcjBhsOin9sPUqNxHPkR2FQCDGHDsbb1M1mGBPvK0dcmdOWoNI8yjwFvOFIVggvbUshZUsCrJAUeMzR89/502Pb2G8wts9nf+bHKyu3AMKsSPUefJWuPyM45+1CVXF/LcxkCCNh1pctd3WM4Vxce31V6hy7cYzTSxl83a2Vmm02fjn3HzEMrSkK0WxAN5aJ1Ya/7UYol8wcqV5I5fKg0eqhfZtGy1erA0FWimS/TjBz0S1fT3ruHr35E3QnQx58rpVhNP",
+            "subject": "CN=Partner05, OU=AS2, O=PartnerOrg05, L=Bangalore, ST=KA, C=IN",
+            "issuer": "CN=Partner05, OU=AS2, O=PartnerOrg05, L=Bangalore, ST=KA, C=IN",
+            "serialNumber": "2271416743795ed8",
+            "validFrom": "2025-12-13T09:29:21.000Z",
+            "validTo": "2026-12-13T09:29:21.000Z",
+            "algorithm": "SHA384withRSA",
+            "keySize": 2048
+        },
+        "metadata": {
+            "importedFrom": "file",
+            "tags": [
+                
+            ],
+            "importedAt": "2026-01-08T08:30:31.757Z",
+            "importedBy": "admin@infinitybeyonds.com",
+            "notes": "Original file: partnercert05.crt"
+        },
+        "usage": {
+            "encryption": true,
+            "signing": true,
+            "verification": true,
+            "decryption": true
+        },
+        "error": {
+            "latest": {
+                "retryCount": 1,
+                "isPersistent": false
+            },
+            "history": [
+                
+            ]
+        },
+        "isActive": false,
+        "isExpired": false,
+        "partnerId": {
+            "name": "trading_partner_21",
+            "as2Id": "trading_partner_21",
+            "email": "trading_partner_21@gmail.com",
+            "id": "695f6b1433ba82ed0dc6091c"
+        },
+        "alias": "trading_partner_21-encrypt",
+        "createdBy": "admin@infinitybeyonds.com",
+        "updatedBy": "admin@infinitybeyonds.com",
+        "createdAt": "2026-01-08T08:30:31.759Z",
+        "updatedAt": "2026-01-09T06:09:47.458Z",
+        "id": "695f6b2733ba82ed0dc60933"
+    },
+    "descriptions": {
+        "alias": "Certificate alias used in keystore.",
+        "certificate.data": "Base64-encoded certificate data (DER format).",
+        "certificate.raw": "Original uploaded certificate bytes encoded as Base64.",
+        "certificate.format": "Certificate format (X.509).",
+        "certificate.type": "Certificate type (public or private).",
+        "certificate.subject": "Certificate subject Distinguished Name.",
+        "certificate.issuer": "Certificate issuer Distinguished Name.",
+        "certificate.serialNumber": "Certificate serial number (hex).",
+        "certificate.validFrom": "Certificate valid from date.",
+        "certificate.validTo": "Certificate valid to date.",
+        "certificate.algorithm": "Signature algorithm (e.g., SHA256withRSA).",
+        "certificate.keySize": "Key size in bits (e.g., 2048, 4096).",
+        "metadata.importedFrom": "Source of import (api, keystore, file).",
+        "metadata.importedAt": "Import timestamp.",
+        "metadata.importedBy": "User who imported the certificate.",
+        "metadata.notes": "Optional notes about the certificate.",
+        "metadata.tags": "Optional tags for categorization.",
+        "usage.encryption": "Can be used for encryption.",
+        "usage.signing": "Can be used for signing.",
+        "usage.verification": "Can be used for verification.",
+        "usage.decryption": "Can be used for decryption.",
+        "isActive": "Whether certificate is active.",
+        "isExpired": "Whether certificate is expired."
+    }
+}

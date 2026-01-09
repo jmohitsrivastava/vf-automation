@@ -1,0 +1,1 @@
+{"role":"readOnlyUser","isEmailVerified":true,"isActive":true,"blocked":false,"blockedReason":"","blockedBy":"system","name":"DeleteUser-ec463132-7ebe-46f1-a926-2bf3fe9b7dba","email":"deletedb2aa8f0-b09d-4ea7-8a27-d7e892c95472@example.com","createdAt":"2026-01-09T05:15:20.422Z","updatedAt":"2026-01-09T05:15:20.422Z","id":"69608ee833ba82ed0dc61c60"}
