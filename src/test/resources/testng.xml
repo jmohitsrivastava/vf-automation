@@ -28,6 +28,7 @@
       <class name="com.ventraflow.automation.tests.partnertests.GetAllPartnersTests"/>
       <class name="com.ventraflow.automation.tests.partnertests.GetPartnerByIdTests"/>
       <class name="com.ventraflow.automation.tests.partnertests.DeactivatePartnerTests"/>
+      <class name="com.ventraflow.automation.tests.partnertests.ActivatePartnerTests"/>
     </classes>
   </test>
 

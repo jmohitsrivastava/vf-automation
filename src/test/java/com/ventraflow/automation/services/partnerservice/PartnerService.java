@@ -87,4 +87,21 @@ public class PartnerService extends BaseService {
                 .response();
     }
 
+    // ✅ Activate partner by ID
+    public Response activatePartner(String token, String partnerId) {
+        String endpoint = baseUrl + "/v1/partners/" + partnerId + "/activate";
+
+        return given()
+                .relaxedHTTPSValidation()
+                .header("Authorization", "Bearer " + token)
+                .header("Content-Type", "application/json")
+                .log().all()
+                .when()
+                .post(endpoint)
+                .then()
+                .log().all()
+                .extract()
+                .response();
+    }
+
 }

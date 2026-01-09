@@ -1,15 +1,18 @@
 package com.ventraflow.automation.tests.partnertests;
 
+import com.ventraflow.automation.models.partnersmodels.PartnerRequest;
 import com.ventraflow.automation.services.partnerservice.PartnerService;
 import com.ventraflow.automation.utils.AuthUtil;
 import io.qameta.allure.*;
 import io.restassured.response.Response;
 import org.testng.Assert;
+import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
+import java.util.ArrayList;
 import java.util.List;
-import java.util.Map;
+import java.util.UUID;
 
 @Epic("Partner Module")
 @Feature("Deactivate Partner API")
@@ -17,6 +20,7 @@ public class DeactivatePartnerTests {
 
     private PartnerService partnerService;
     private String token;
+    private List<String> partnersToCleanup = new ArrayList<>();
 
     @BeforeMethod
     public void setup() {
@@ -25,29 +29,59 @@ public class DeactivatePartnerTests {
         Assert.assertNotNull(token, "Token should not be null");
     }
 
-    // Helper method to find an active/registered partner that can be deactivated
-    private String findActivePartnerForDeactivation(int startIndex) {
-        Response allPartnersResponse = partnerService.getAllPartners(token);
-        List<Map<String, Object>> partners = allPartnersResponse.jsonPath().getList("results");
+    @AfterMethod(alwaysRun = true)
+    @Step("Cleanup: Delete created partners after test")
+    public void cleanup() {
+        List<String> toRemove = new ArrayList<>();
+        for (String partnerId : partnersToCleanup) {
+            try {
+                Response resp = partnerService.deletePartner(token, partnerId);
+                int statusCode = resp.statusCode();
+                Allure.addAttachment("Cleanup Delete Partner: " + partnerId, "application/json", resp.getBody().asPrettyString(), ".json");
+                
+                if (statusCode == 200 || statusCode == 204 || statusCode == 404) {
+                    toRemove.add(partnerId);
+                    Allure.step("Successfully deleted partner: " + partnerId);
+                } else {
+                    Allure.step("Warning: Failed to delete partner " + partnerId + " with status: " + statusCode);
+                }
+            } catch (Exception e) {
+                Allure.step("Error deleting partner " + partnerId + ": " + e.getMessage());
+            }
+        }
+        partnersToCleanup.removeAll(toRemove);
+    }
 
-        if (partners.isEmpty()) {
+    // Helper method to create a new partner for testing
+    private String createNewPartnerForTest() {
+        Allure.step("Creating a new partner for test");
+        PartnerRequest req = new PartnerRequest();
+        req.setName("TestPartner-" + UUID.randomUUID());
+        req.setAs2Id("AS2-" + UUID.randomUUID());
+        req.setX509Alias("Alias-" + UUID.randomUUID());
+        req.setEmail("test+" + UUID.randomUUID() + "@mail.com");
+        req.setIsaQualifier("ZZ");
+        req.setIsaIdentifier(List.of("123456789"));
+        req.setGsIdentifier(List.of("987654321"));
+
+        Response createResponse = partnerService.createPartner(token, req);
+        Allure.addAttachment("Create Partner Response", "application/json", createResponse.getBody().asPrettyString(), ".json");
+
+        if (createResponse.statusCode() != 201) {
+            Allure.step("Failed to create partner for test. Status: " + createResponse.statusCode());
             return null;
         }
 
-        // Start from the given index and find the first non-inactive partner
-        for (int i = startIndex; i < partners.size(); i++) {
-            Map<String, Object> partner = partners.get(i);
-            Object statusObj = partner.get("status");
-            if (statusObj == null) continue;
-            String status = statusObj.toString();
-            // Only deactivate partners with status "registered" or "active"
-            if ("registered".equalsIgnoreCase(status) || "active".equalsIgnoreCase(status)) {
-                Object idObj = partner.get("id");
-                if (idObj == null) continue;
-                return idObj.toString();
-            }
+        String partnerId = createResponse.jsonPath().getString("id");
+        if (partnerId == null) partnerId = createResponse.jsonPath().getString("data.id");
+        if (partnerId == null) partnerId = createResponse.jsonPath().getString("partner.id");
+
+        if (partnerId != null) {
+            partnersToCleanup.add(partnerId);
+            Allure.step("Partner created successfully: " + partnerId);
         }
-        return null;
+
+        return partnerId;
     }
 
     // 🔹 1. Deactivate partner by valid dynamic ID - Happy Path
@@ -55,15 +89,15 @@ public class DeactivatePartnerTests {
     @Severity(SeverityLevel.BLOCKER)
     @Story("Valid partner ID should deactivate successfully")
     public void deactivatePartnerByIdValidDynamic() {
-        Allure.step("Fetching a partner with status 'registered' or 'active' for deactivation");
-        String partnerId = findActivePartnerForDeactivation(0);
-
+        // Create a new partner for this test
+        String partnerId = createNewPartnerForTest();
         if (partnerId == null) {
-            Allure.step("No active/registered partner found. Skipping test.");
+            Allure.step("Failed to create partner for test. Skipping test.");
+            Assert.fail("Failed to create partner for test");
             return;
         }
 
-        Allure.step("Dynamic partnerId fetched: " + partnerId);
+        Allure.step("Created new partner for test: " + partnerId);
         Allure.step("Deactivating partner by ID: " + partnerId);
         Response response = partnerService.deactivatePartner(token, partnerId);
 
@@ -179,11 +213,11 @@ public class DeactivatePartnerTests {
     @Severity(SeverityLevel.BLOCKER)
     @Story("Deactivate response should contain message and affectedPartnerships fields")
     public void validateDeactivateResponseStructure() {
-        Allure.step("Fetching a partner with status 'registered' or 'active' for deactivation");
-        String partnerId = findActivePartnerForDeactivation(1); // Use index 1 to get different partner
-
+        // Create a new partner for this test
+        String partnerId = createNewPartnerForTest();
         if (partnerId == null) {
-            Allure.step("No active/registered partner found. Skipping test.");
+            Allure.step("Failed to create partner for test. Skipping test.");
+            Assert.fail("Failed to create partner for test");
             return;
         }
 
@@ -218,36 +252,24 @@ public class DeactivatePartnerTests {
     @Severity(SeverityLevel.NORMAL)
     @Story("Deactivating already inactive partner should return appropriate response")
     public void deactivateAlreadyInactivePartner() {
-        Allure.step("Fetching all partners to find an inactive partner");
-        Response allPartnersResponse = partnerService.getAllPartners(token);
-        List<Map<String, Object>> partners = allPartnersResponse.jsonPath().getList("results");
-
-        if (partners.isEmpty()) {
-            Allure.step("No partners found in DB. Skipping test.");
+        // Create a new partner and deactivate it first
+        String partnerId = createNewPartnerForTest();
+        if (partnerId == null) {
+            Allure.step("Failed to create partner for test. Skipping test.");
+            Assert.fail("Failed to create partner for test");
             return;
         }
 
-        // Find a partner that is inactive
-        String inactivePartnerId = null;
-        for (Map<String, Object> partner : partners) {
-            Object statusObj = partner.get("status");
-            if (statusObj == null) continue;
-            String status = statusObj.toString();
-            if ("inactive".equalsIgnoreCase(status)) {
-                Object idObj = partner.get("id");
-                if (idObj == null) continue;
-                inactivePartnerId = idObj.toString();
-                break;
-            }
+        // First deactivate the partner
+        Allure.step("Deactivating partner first: " + partnerId);
+        Response firstDeactivate = partnerService.deactivatePartner(token, partnerId);
+        if (firstDeactivate.statusCode() != 200) {
+            Allure.step("Failed to deactivate partner initially. Status: " + firstDeactivate.statusCode());
         }
 
-        if (inactivePartnerId == null) {
-            Allure.step("No inactive partner found. Skipping test.");
-            return;
-        }
-
-        Allure.step("Attempting to deactivate already inactive partner: " + inactivePartnerId);
-        Response response = partnerService.deactivatePartner(token, inactivePartnerId);
+        // Now try to deactivate again (should be already inactive)
+        Allure.step("Attempting to deactivate already inactive partner: " + partnerId);
+        Response response = partnerService.deactivatePartner(token, partnerId);
 
         Allure.addAttachment("Response Body", "application/json", response.getBody().asPrettyString(), ".json");
 
@@ -262,11 +284,11 @@ public class DeactivatePartnerTests {
     @Severity(SeverityLevel.BLOCKER)
     @Story("Partner status should change to inactive after successful deactivation")
     public void verifyPartnerStatusAfterDeactivation() {
-        Allure.step("Fetching a partner with status 'registered' or 'active' for deactivation");
-        String partnerId = findActivePartnerForDeactivation(2); // Use index 2 to get different partner
-
+        // Create a new partner for this test
+        String partnerId = createNewPartnerForTest();
         if (partnerId == null) {
-            Allure.step("No active/registered partner found. Skipping test.");
+            Allure.step("Failed to create partner for test. Skipping test.");
+            Assert.fail("Failed to create partner for test");
             return;
         }
 
@@ -300,11 +322,11 @@ public class DeactivatePartnerTests {
     @Severity(SeverityLevel.NORMAL)
     @Story("affectedPartnerships should be a valid non-negative integer")
     public void verifyAffectedPartnershipsValue() {
-        Allure.step("Fetching a partner with status 'registered' or 'active' for deactivation");
-        String partnerId = findActivePartnerForDeactivation(3); // Use index 3 to get different partner
-
+        // Create a new partner for this test
+        String partnerId = createNewPartnerForTest();
         if (partnerId == null) {
-            Allure.step("No active/registered partner found. Skipping test.");
+            Allure.step("Failed to create partner for test. Skipping test.");
+            Assert.fail("Failed to create partner for test");
             return;
         }
 

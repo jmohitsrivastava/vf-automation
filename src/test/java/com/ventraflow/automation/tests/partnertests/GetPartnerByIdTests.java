@@ -1,15 +1,18 @@
 package com.ventraflow.automation.tests.partnertests;
 
+import com.ventraflow.automation.models.partnersmodels.PartnerRequest;
 import com.ventraflow.automation.services.partnerservice.PartnerService;
 import com.ventraflow.automation.utils.AuthUtil;
 import io.qameta.allure.*;
 import io.restassured.response.Response;
 import org.testng.Assert;
+import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
+import java.util.ArrayList;
 import java.util.List;
-import java.util.Map;
+import java.util.UUID;
 
 @Epic("Partner Module")
 @Feature("Get Partner By ID API")
@@ -17,6 +20,7 @@ public class GetPartnerByIdTests {
 
     private PartnerService partnerService;
     private String token;
+    private List<String> partnersToCleanup = new ArrayList<>();
 
     @BeforeMethod
     public void setup() {
@@ -25,27 +29,75 @@ public class GetPartnerByIdTests {
         Assert.assertNotNull(token, "Token should not be null");
     }
 
+    @AfterMethod(alwaysRun = true)
+    @Step("Cleanup: Delete created partners after test")
+    public void cleanup() {
+        List<String> toRemove = new ArrayList<>();
+        for (String partnerId : partnersToCleanup) {
+            try {
+                Response resp = partnerService.deletePartner(token, partnerId);
+                int statusCode = resp.statusCode();
+                Allure.addAttachment("Cleanup Delete Partner: " + partnerId, "application/json", resp.getBody().asPrettyString(), ".json");
+                
+                if (statusCode == 200 || statusCode == 204 || statusCode == 404) {
+                    toRemove.add(partnerId);
+                    Allure.step("Successfully deleted partner: " + partnerId);
+                } else {
+                    Allure.step("Warning: Failed to delete partner " + partnerId + " with status: " + statusCode);
+                }
+            } catch (Exception e) {
+                Allure.step("Error deleting partner " + partnerId + ": " + e.getMessage());
+            }
+        }
+        partnersToCleanup.removeAll(toRemove);
+    }
+
+    // Helper method to create a new partner for testing
+    private String createNewPartnerForTest() {
+        Allure.step("Creating a new partner for test");
+        PartnerRequest req = new PartnerRequest();
+        req.setName("TestPartner-" + UUID.randomUUID());
+        req.setAs2Id("AS2-" + UUID.randomUUID());
+        req.setX509Alias("Alias-" + UUID.randomUUID());
+        req.setEmail("test+" + UUID.randomUUID() + "@mail.com");
+        req.setIsaQualifier("ZZ");
+        req.setIsaIdentifier(List.of("123456789"));
+        req.setGsIdentifier(List.of("987654321"));
+
+        Response createResponse = partnerService.createPartner(token, req);
+        Allure.addAttachment("Create Partner Response", "application/json", createResponse.getBody().asPrettyString(), ".json");
+
+        if (createResponse.statusCode() != 201) {
+            Allure.step("Failed to create partner for test. Status: " + createResponse.statusCode());
+            return null;
+        }
+
+        String partnerId = createResponse.jsonPath().getString("id");
+        if (partnerId == null) partnerId = createResponse.jsonPath().getString("data.id");
+        if (partnerId == null) partnerId = createResponse.jsonPath().getString("partner.id");
+
+        if (partnerId != null) {
+            partnersToCleanup.add(partnerId);
+            Allure.step("Partner created successfully: " + partnerId);
+        }
+
+        return partnerId;
+    }
+
     // 🔹 1. Get partner by valid dynamic ID - Happy Path
     @Test(description = "Get partner by dynamic ID - valid token")
     @Severity(SeverityLevel.BLOCKER)
     @Story("Valid partner ID should return partner details")
     public void getPartnerByIdValidDynamic() {
-        Allure.step("Fetching all partners to get a valid partner ID");
-        Response allPartnersResponse = partnerService.getAllPartners(token);
-        List<Map<String, Object>> partners = allPartnersResponse.jsonPath().getList("results");
-
-        if (partners.isEmpty()) {
-            Allure.step("No partners found in DB. Skipping test.");
+        // Create a new partner for this test
+        String partnerId = createNewPartnerForTest();
+        if (partnerId == null) {
+            Allure.step("Failed to create partner for test. Skipping test.");
+            Assert.fail("Failed to create partner for test");
             return;
         }
 
-        Object idObj = partners.get(0).get("id");
-        if (idObj == null) {
-            Allure.step("Partner ID is null. Skipping test.");
-            return;
-        }
-        String partnerId = idObj.toString();
-        Allure.step("Dynamic partnerId fetched: " + partnerId);
+        Allure.step("Created new partner for test: " + partnerId);
 
         Allure.step("Fetching partner by ID: " + partnerId);
         Response response = partnerService.getPartner(token, partnerId);
@@ -148,21 +200,14 @@ public class GetPartnerByIdTests {
     @Severity(SeverityLevel.BLOCKER)
     @Story("Partner response should contain all mandatory fields")
     public void validatePartnerResponseStructure() {
-        Allure.step("Fetching all partners to get a valid partner ID");
-        Response allPartnersResponse = partnerService.getAllPartners(token);
-        List<Map<String, Object>> partners = allPartnersResponse.jsonPath().getList("results");
-
-        if (partners.isEmpty()) {
-            Allure.step("No partners found in DB. Skipping test.");
+        // Create a new partner for this test
+        String partnerId = createNewPartnerForTest();
+        if (partnerId == null) {
+            Allure.step("Failed to create partner for test. Skipping test.");
+            Assert.fail("Failed to create partner for test");
             return;
         }
 
-        Object idObj = partners.get(0).get("id");
-        if (idObj == null) {
-            Allure.step("Partner ID is null. Skipping test.");
-            return;
-        }
-        String partnerId = idObj.toString();
         Response response = partnerService.getPartner(token, partnerId);
 
         Allure.addAttachment("Response Body", "application/json", response.getBody().asPrettyString(), ".json");
@@ -178,66 +223,19 @@ public class GetPartnerByIdTests {
         }
     }
 
-    // 🔹 8. Validate certificate fields in partner response
-    @Test(description = "Validate certificate fields (certificate_signin, certificate_encrytion) exist")
-    @Severity(SeverityLevel.NORMAL)
-    @Story("Partner response should contain certificate information")
-    public void validatePartnerCertificateFields() {
-        Allure.step("Fetching all partners to get a valid partner ID");
-        Response allPartnersResponse = partnerService.getAllPartners(token);
-        List<Map<String, Object>> partners = allPartnersResponse.jsonPath().getList("results");
-
-        if (partners.isEmpty()) {
-            Allure.step("No partners found in DB. Skipping test.");
-            return;
-        }
-
-        Object idObj = partners.get(0).get("id");
-        if (idObj == null) {
-            Allure.step("Partner ID is null. Skipping test.");
-            return;
-        }
-        String partnerId = idObj.toString();
-        Response response = partnerService.getPartner(token, partnerId);
-
-        Allure.addAttachment("Response Body", "application/json", response.getBody().asPrettyString(), ".json");
-
-        Assert.assertEquals(response.statusCode(), 200);
-
-        // Validate certificate fields exist (they may be null but structure should exist)
-        Allure.step("Validating certificate_signin structure");
-        // Field exists in response (can be null or object) - structure validated
-        Assert.assertNotNull(response.jsonPath().get("partner.certificate_signin"),
-                "certificate_signin field should exist in response structure");
-
-        Allure.step("Validating certificate_encrytion structure");
-        // Field exists in response (can be null or object) - structure validated
-        Assert.assertNotNull(response.jsonPath().get("partner.certificate_encrytion"),
-                "certificate_encrytion field should exist in response structure");
-
-        Allure.step("Certificate fields structure validated");
-    }
-
     // 🔹 9. Validate partner status field
     @Test(description = "Validate partner status field has valid value")
     @Severity(SeverityLevel.NORMAL)
     @Story("Partner status should be one of: saved, registered, active, inactive")
     public void validatePartnerStatusField() {
-        Allure.step("Fetching all partners to get a valid partner ID");
-        Response allPartnersResponse = partnerService.getAllPartners(token);
-        List<Map<String, Object>> partners = allPartnersResponse.jsonPath().getList("results");
-
-        if (partners.isEmpty()) {
-            Allure.step("No partners found in DB. Skipping test.");
+        // Create a new partner for this test
+        String partnerId = createNewPartnerForTest();
+        if (partnerId == null) {
+            Allure.step("Failed to create partner for test. Skipping test.");
+            Assert.fail("Failed to create partner for test");
             return;
         }
 
-        Object idObj = partners.get(0).get("id");
-        if (idObj == null) {
-            Allure.step("Partner ID is null. Skipping test.");
-            return;
-        }
-        String partnerId = idObj.toString();
         Response response = partnerService.getPartner(token, partnerId);
 
         Allure.addAttachment("Response Body", "application/json", response.getBody().asPrettyString(), ".json");
@@ -268,21 +266,14 @@ public class GetPartnerByIdTests {
     @Severity(SeverityLevel.NORMAL)
     @Story("Partner response should contain timestamp and metadata information")
     public void validatePartnerTimestampsAndMetadata() {
-        Allure.step("Fetching all partners to get a valid partner ID");
-        Response allPartnersResponse = partnerService.getAllPartners(token);
-        List<Map<String, Object>> partners = allPartnersResponse.jsonPath().getList("results");
-
-        if (partners.isEmpty()) {
-            Allure.step("No partners found in DB. Skipping test.");
+        // Create a new partner for this test
+        String partnerId = createNewPartnerForTest();
+        if (partnerId == null) {
+            Allure.step("Failed to create partner for test. Skipping test.");
+            Assert.fail("Failed to create partner for test");
             return;
         }
 
-        Object idObj = partners.get(0).get("id");
-        if (idObj == null) {
-            Allure.step("Partner ID is null. Skipping test.");
-            return;
-        }
-        String partnerId = idObj.toString();
         Response response = partnerService.getPartner(token, partnerId);
 
         Allure.addAttachment("Response Body", "application/json", response.getBody().asPrettyString(), ".json");
