@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Email Notification Test Suite">
+  
+  <listeners>
+    <listener class-name="com.ventraflow.automation.listeners.TestFailureListener"/>
+    <listener class-name="com.ventraflow.automation.listeners.TestSuiteCompletionListener"/>
+  </listeners>
+
+  <!-- ===================== EMAIL NOTIFICATION TEST ===================== -->
+  <test name="Email Test - Fail Test Check">
+    <classes>
+      <class name="com.ventraflow.automation.tests.failchectest.FailTest"/>
+    </classes>
+  </test>
+
+</suite>

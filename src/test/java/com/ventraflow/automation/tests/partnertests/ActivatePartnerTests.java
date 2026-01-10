@@ -6,6 +6,7 @@ import com.ventraflow.automation.utils.AuthUtil;
 import io.qameta.allure.*;
 import io.restassured.response.Response;
 import org.testng.Assert;
+import org.testng.annotations.AfterClass;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
@@ -50,6 +51,36 @@ public class ActivatePartnerTests {
             }
         }
         partnersToCleanup.removeAll(toRemove);
+    }
+
+    @AfterClass(alwaysRun = true)
+    @Step("Final Cleanup: Ensure all created partners are deleted")
+    public void finalCleanup() {
+        if (partnersToCleanup.isEmpty()) {
+            Allure.step("No partners to cleanup - all partners already deleted");
+            return;
+        }
+        
+        Allure.step("Final cleanup: Deleting " + partnersToCleanup.size() + " remaining partners");
+        for (String partnerId : new ArrayList<>(partnersToCleanup)) {
+            try {
+                Response resp = partnerService.deletePartner(token, partnerId);
+                int statusCode = resp.statusCode();
+                Allure.addAttachment("Final Cleanup - Delete Partner: " + partnerId, "application/json", resp.getBody().asPrettyString(), ".json");
+                
+                if (statusCode == 200 || statusCode == 204 || statusCode == 404) {
+                    partnersToCleanup.remove(partnerId);
+                    Allure.step("Final cleanup: Successfully deleted partner: " + partnerId);
+                } else {
+                    Allure.step("Final cleanup: Failed to delete partner " + partnerId + " with status: " + statusCode);
+                }
+                System.out.println("Final Cleanup - Deleted Partner: " + partnerId + " => Status: " + statusCode);
+            } catch (Exception e) {
+                Allure.step("Final cleanup: Error deleting partner " + partnerId + ": " + e.getMessage());
+                System.err.println("Final cleanup: Error deleting partner " + partnerId + ": " + e.getMessage());
+            }
+        }
+        partnersToCleanup.clear();
     }
 
     // Helper method to create a new partner (active by default)

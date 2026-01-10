@@ -31,4 +31,8 @@ public class ConfigReader {
         }
         return value;
     }
+
+    public static String get(String key, String defaultValue) {
+        return properties.getProperty(key, defaultValue);
+    }
 }

@@ -100,7 +100,7 @@ public class DeletePartnerTests {
         String invalidPartnerId = "nonexisting-" + UUID.randomUUID();
         Response res = partnerService.deletePartner(validToken, invalidPartnerId);
         addAttachment("Delete Non-existing Partner Response", res.asPrettyString());
-        Assert.assertTrue(res.statusCode() == 404 || res.statusCode() == 400);
+        Assert.assertTrue(res.statusCode() == 400);
     }
 
     // 3. Create multiple partners and cleanup

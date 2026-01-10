@@ -114,10 +114,10 @@ public class GetAllCertificatesTests {
         Assert.assertEquals(response.statusCode(), 401, "Null token should return 401");
     }
 
-    // 🔹 6. Validate totalResults matches array size
-    @Test(description = "Validate totalResults matches actual results array size")
+    // 🔹 6. Validate pagination logic - results array size should respect pagination
+    @Test(description = "Validate pagination - results array size should respect limit and totalResults")
     @Severity(SeverityLevel.NORMAL)
-    @Story("totalResults should match the size of results array")
+    @Story("results array size should respect pagination limits and not exceed totalResults")
     public void validateTotalResultsCount() {
         Allure.step("Fetching all certificates");
         Response response = certificateService.getAllCertificates(token);
@@ -127,10 +127,34 @@ public class GetAllCertificatesTests {
         Assert.assertEquals(response.statusCode(), 200);
 
         int totalResults = response.jsonPath().getInt("totalResults");
+        int limit = response.jsonPath().getInt("limit");
+        int page = response.jsonPath().getInt("page");
+        int totalPages = response.jsonPath().getInt("totalPages");
         List<Object> results = response.jsonPath().getList("results");
 
-        Allure.step("Total Results: " + totalResults + ", Results Array Size: " + results.size());
-        Assert.assertEquals(results.size(), totalResults, "results array size should match totalResults");
+        Allure.step("Pagination Info - Page: " + page + ", Limit: " + limit + ", Total Pages: " + totalPages + 
+                    ", Total Results: " + totalResults + ", Results Array Size: " + results.size());
+
+        // Results array should never be larger than totalResults
+        Assert.assertTrue(results.size() <= totalResults, 
+            "Results array size (" + results.size() + ") should not exceed totalResults (" + totalResults + ")");
+
+        // Results array should not exceed the limit per page
+        Assert.assertTrue(results.size() <= limit, 
+            "Results array size (" + results.size() + ") should not exceed limit (" + limit + ") per page");
+
+        // On the last page, results size should be: totalResults % limit (or limit if remainder is 0)
+        if (page == totalPages && totalPages > 0) {
+            int expectedLastPageSize = (totalResults % limit == 0) ? limit : (totalResults % limit);
+            Assert.assertEquals(results.size(), expectedLastPageSize,
+                "On last page, results array size should match expected size based on totalResults and limit");
+        } else {
+            // On non-last pages, results size should equal limit (if there are more results)
+            if (totalResults > (page - 1) * limit) {
+                Assert.assertTrue(results.size() <= limit && results.size() > 0,
+                    "On page " + page + ", results array size should be between 1 and limit (" + limit + ")");
+            }
+        }
     }
 
     // 🔹 7. Validate certificate object structure (certificate, metadata, usage)

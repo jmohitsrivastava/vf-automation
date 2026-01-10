@@ -27,4 +27,22 @@ public class CertificateService extends BaseService {
                 .response();
     }
 
+    // ✅ Get certificate by ID
+    public Response getCertificateById(String token, String certificateId) {
+        String endpoint = baseUrl + "/v1/certificates/" + certificateId;
+
+        return given()
+                .relaxedHTTPSValidation()
+                .header("Authorization", "Bearer " + token)
+                .header("Content-Type", "application/json")
+                .log().all()
+                .when()
+                .get(endpoint)
+                .then()
+                .log().all()
+                .extract()
+                .response();
+    }
+
+    
 }
